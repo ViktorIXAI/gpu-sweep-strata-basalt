@@ -1,7 +1,0 @@
-model: qwen3.8-flash-next-custom-iq2-xs-128k
-max_context: 131072 loaded: True
-CTX~40k prompt=36496 total=73.5s rate=   497 tok/s (mixed) text=''
-CTX~40k WARM out=60 in 72.4s -> ~  0.8 tok/s
-CTX~100k prompt=94783 total=176.5s rate=   537 tok/s (mixed) text=''
-CTX~100k WARM out=60 in 174.6s -> ~  0.3 tok/s
-NEEDLE@~94807 prompt total=187.6s found=False text=''
