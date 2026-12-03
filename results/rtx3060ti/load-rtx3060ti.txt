@@ -1,0 +1,37 @@
+{
+  "seconds": 300,
+  "streams": 3,
+  "requests": 12,
+  "errors": 0,
+  "tokens_total": 14400,
+  "avg_tok_s": 48.0,
+  "gpu_temp_c avg/max": [
+    57.5,
+    63.72
+  ],
+  "power_w avg/max": [
+    130.2,
+    168.53
+  ],
+  "sm_mhz avg/max": [
+    1918.2,
+    1950.0
+  ],
+  "fan_pct avg/max": [
+    40.2,
+    44.0
+  ],
+  "gpu_util avg/max": [
+    91.2,
+    100.0
+  ],
+  "cpu_pkg_c avg/max": [
+    null,
+    null
+  ],
+  "nvme_c avg/max": [
+    null,
+    null
+  ],
+  "swap_peak_mib": 0
+}

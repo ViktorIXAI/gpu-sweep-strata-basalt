@@ -1,0 +1,541 @@
+{"ts": 1796314745, "gpu_temp_c": 33.31, "mem_temp_c": null, "power_w": 39.89, "sm_mhz": 1665.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 0.0, "vram_mib": 7185.0}
+{"ts": 1796314746, "gpu_temp_c": 34.69, "mem_temp_c": null, "power_w": 47.79, "sm_mhz": 1740.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 42.0, "vram_mib": 7189.0}
+{"ts": 1796314747, "gpu_temp_c": 35.12, "mem_temp_c": null, "power_w": 58.0, "sm_mhz": 1950.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 22.0, "vram_mib": 7189.0}
+{"ts": 1796314748, "gpu_temp_c": 35.78, "mem_temp_c": null, "power_w": 60.86, "sm_mhz": 1950.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 32.0, "vram_mib": 7189.0}
+{"ts": 1796314749, "gpu_temp_c": 36.0, "mem_temp_c": null, "power_w": 61.25, "sm_mhz": 1950.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 27.0, "vram_mib": 7189.0}
+{"ts": 1796314750, "gpu_temp_c": 35.03, "mem_temp_c": null, "power_w": 57.05, "sm_mhz": 1830.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 54.0, "vram_mib": 7189.0}
+{"ts": 1796314751, "gpu_temp_c": 35.25, "mem_temp_c": null, "power_w": 53.04, "sm_mhz": 1830.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 38.0, "vram_mib": 7189.0}
+{"ts": 1796314752, "gpu_temp_c": 35.12, "mem_temp_c": null, "power_w": 51.38, "sm_mhz": 1665.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 44.0, "vram_mib": 7189.0}
+{"ts": 1796314753, "gpu_temp_c": 34.5, "mem_temp_c": null, "power_w": 46.03, "sm_mhz": 1665.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 7.0, "vram_mib": 7191.0}
+{"ts": 1796314754, "gpu_temp_c": 34.22, "mem_temp_c": null, "power_w": 40.0, "sm_mhz": 1950.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 14.0, "vram_mib": 7207.0}
+{"ts": 1796314755, "gpu_temp_c": 38.0, "mem_temp_c": null, "power_w": 84.44, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 71.0, "vram_mib": 7269.0}
+{"ts": 1796314756, "gpu_temp_c": 42.75, "mem_temp_c": null, "power_w": 117.64, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 95.0, "vram_mib": 7269.0}
+{"ts": 1796314758, "gpu_temp_c": 43.03, "mem_temp_c": null, "power_w": 126.14, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 100.0, "vram_mib": 7269.0}
+{"ts": 1796314759, "gpu_temp_c": 42.56, "mem_temp_c": null, "power_w": 105.78, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 95.0, "vram_mib": 7269.0}
+{"ts": 1796314760, "gpu_temp_c": 44.81, "mem_temp_c": null, "power_w": 130.05, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 92.0, "vram_mib": 7269.0}
+{"ts": 1796314761, "gpu_temp_c": 47.09, "mem_temp_c": null, "power_w": 143.3, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 94.0, "vram_mib": 7269.0}
+{"ts": 1796314762, "gpu_temp_c": 46.34, "mem_temp_c": null, "power_w": 132.7, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 96.0, "vram_mib": 7269.0}
+{"ts": 1796314763, "gpu_temp_c": 43.78, "mem_temp_c": null, "power_w": 104.88, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 81.0, "vram_mib": 7269.0}
+{"ts": 1796314764, "gpu_temp_c": 46.0, "mem_temp_c": null, "power_w": 117.81, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 100.0, "vram_mib": 7269.0}
+{"ts": 1796314765, "gpu_temp_c": 42.84, "mem_temp_c": null, "power_w": 103.22, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 92.0, "vram_mib": 7269.0}
+{"ts": 1796314766, "gpu_temp_c": 42.41, "mem_temp_c": null, "power_w": 94.73, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 20.0, "vram_mib": 7269.0}
+{"ts": 1796314768, "gpu_temp_c": 47.38, "mem_temp_c": null, "power_w": 103.5, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 91.0, "vram_mib": 7269.0}
+{"ts": 1796314769, "gpu_temp_c": 48.12, "mem_temp_c": null, "power_w": 122.4, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 92.0, "vram_mib": 7269.0}
+{"ts": 1796314770, "gpu_temp_c": 48.38, "mem_temp_c": null, "power_w": 123.75, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 96.0, "vram_mib": 7269.0}
+{"ts": 1796314771, "gpu_temp_c": 49.34, "mem_temp_c": null, "power_w": 136.63, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 94.0, "vram_mib": 7269.0}
+{"ts": 1796314772, "gpu_temp_c": 49.69, "mem_temp_c": null, "power_w": 139.87, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 30.0, "gpu_util": 86.0, "vram_mib": 7283.0}
+{"ts": 1796314773, "gpu_temp_c": 45.19, "mem_temp_c": null, "power_w": 80.78, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 31.0, "gpu_util": 100.0, "vram_mib": 7297.0}
+{"ts": 1796314774, "gpu_temp_c": 48.22, "mem_temp_c": null, "power_w": 116.62, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 31.0, "gpu_util": 96.0, "vram_mib": 7297.0}
+{"ts": 1796314775, "gpu_temp_c": 49.62, "mem_temp_c": null, "power_w": 127.83, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 31.0, "gpu_util": 98.0, "vram_mib": 7297.0}
+{"ts": 1796314777, "gpu_temp_c": 49.25, "mem_temp_c": null, "power_w": 132.59, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 31.0, "gpu_util": 90.0, "vram_mib": 7297.0}
+{"ts": 1796314778, "gpu_temp_c": 49.72, "mem_temp_c": null, "power_w": 127.22, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 31.0, "gpu_util": 100.0, "vram_mib": 7297.0}
+{"ts": 1796314779, "gpu_temp_c": 51.03, "mem_temp_c": null, "power_w": 132.16, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 32.0, "gpu_util": 100.0, "vram_mib": 7297.0}
+{"ts": 1796314780, "gpu_temp_c": 51.53, "mem_temp_c": null, "power_w": 137.47, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 32.0, "gpu_util": 97.0, "vram_mib": 7297.0}
+{"ts": 1796314781, "gpu_temp_c": 49.22, "mem_temp_c": null, "power_w": 118.76, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 32.0, "gpu_util": 100.0, "vram_mib": 7297.0}
+{"ts": 1796314782, "gpu_temp_c": 50.38, "mem_temp_c": null, "power_w": 106.81, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 33.0, "gpu_util": 91.0, "vram_mib": 7297.0}
+{"ts": 1796314783, "gpu_temp_c": 49.22, "mem_temp_c": null, "power_w": 111.46, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 33.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314784, "gpu_temp_c": 50.91, "mem_temp_c": null, "power_w": 107.06, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 33.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314786, "gpu_temp_c": 53.28, "mem_temp_c": null, "power_w": 133.28, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 33.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314787, "gpu_temp_c": 53.78, "mem_temp_c": null, "power_w": 152.32, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 33.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796314788, "gpu_temp_c": 54.31, "mem_temp_c": null, "power_w": 138.05, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 34.0, "gpu_util": 100.0, "vram_mib": 7303.0}
+{"ts": 1796314789, "gpu_temp_c": 52.62, "mem_temp_c": null, "power_w": 118.97, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 34.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314790, "gpu_temp_c": 51.81, "mem_temp_c": null, "power_w": 105.79, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 35.0, "gpu_util": 81.0, "vram_mib": 7303.0}
+{"ts": 1796314791, "gpu_temp_c": 52.72, "mem_temp_c": null, "power_w": 131.03, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 35.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314792, "gpu_temp_c": 55.0, "mem_temp_c": null, "power_w": 146.13, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 35.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314793, "gpu_temp_c": 52.56, "mem_temp_c": null, "power_w": 112.72, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 35.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796314794, "gpu_temp_c": 54.16, "mem_temp_c": null, "power_w": 131.67, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 35.0, "gpu_util": 89.0, "vram_mib": 7303.0}
+{"ts": 1796314796, "gpu_temp_c": 55.03, "mem_temp_c": null, "power_w": 141.57, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 35.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796314797, "gpu_temp_c": 55.28, "mem_temp_c": null, "power_w": 130.1, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 35.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796314798, "gpu_temp_c": 55.88, "mem_temp_c": null, "power_w": 142.67, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 36.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796314799, "gpu_temp_c": 55.19, "mem_temp_c": null, "power_w": 137.85, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 36.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314800, "gpu_temp_c": 54.38, "mem_temp_c": null, "power_w": 113.32, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 36.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796314801, "gpu_temp_c": 55.53, "mem_temp_c": null, "power_w": 130.1, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 36.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796314802, "gpu_temp_c": 55.09, "mem_temp_c": null, "power_w": 138.59, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 36.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796314803, "gpu_temp_c": 56.88, "mem_temp_c": null, "power_w": 139.35, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 37.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314804, "gpu_temp_c": 55.31, "mem_temp_c": null, "power_w": 142.0, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 37.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314806, "gpu_temp_c": 53.94, "mem_temp_c": null, "power_w": 124.79, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 37.0, "gpu_util": 100.0, "vram_mib": 7303.0}
+{"ts": 1796314807, "gpu_temp_c": 56.16, "mem_temp_c": null, "power_w": 125.76, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 37.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314808, "gpu_temp_c": 55.91, "mem_temp_c": null, "power_w": 127.74, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 37.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796314809, "gpu_temp_c": 53.91, "mem_temp_c": null, "power_w": 116.31, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 37.0, "gpu_util": 100.0, "vram_mib": 7303.0}
+{"ts": 1796314810, "gpu_temp_c": 54.78, "mem_temp_c": null, "power_w": 107.19, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 37.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314811, "gpu_temp_c": 55.56, "mem_temp_c": null, "power_w": 123.64, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 37.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314812, "gpu_temp_c": 57.97, "mem_temp_c": null, "power_w": 148.98, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 37.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314813, "gpu_temp_c": 58.41, "mem_temp_c": null, "power_w": 152.92, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 38.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314814, "gpu_temp_c": 57.06, "mem_temp_c": null, "power_w": 152.44, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 38.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314816, "gpu_temp_c": 56.16, "mem_temp_c": null, "power_w": 128.62, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 38.0, "gpu_util": 89.0, "vram_mib": 7303.0}
+{"ts": 1796314817, "gpu_temp_c": 57.09, "mem_temp_c": null, "power_w": 120.61, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314818, "gpu_temp_c": 56.53, "mem_temp_c": null, "power_w": 134.41, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314819, "gpu_temp_c": 57.53, "mem_temp_c": null, "power_w": 123.0, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 91.0, "vram_mib": 7303.0}
+{"ts": 1796314820, "gpu_temp_c": 58.22, "mem_temp_c": null, "power_w": 142.36, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314821, "gpu_temp_c": 57.56, "mem_temp_c": null, "power_w": 131.3, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 84.0, "vram_mib": 7303.0}
+{"ts": 1796314822, "gpu_temp_c": 57.5, "mem_temp_c": null, "power_w": 131.61, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 91.0, "vram_mib": 7303.0}
+{"ts": 1796314823, "gpu_temp_c": 57.5, "mem_temp_c": null, "power_w": 135.71, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314824, "gpu_temp_c": 55.62, "mem_temp_c": null, "power_w": 123.43, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314825, "gpu_temp_c": 57.12, "mem_temp_c": null, "power_w": 118.29, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314827, "gpu_temp_c": 57.19, "mem_temp_c": null, "power_w": 125.95, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314828, "gpu_temp_c": 58.25, "mem_temp_c": null, "power_w": 134.65, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314829, "gpu_temp_c": 58.22, "mem_temp_c": null, "power_w": 143.16, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 100.0, "vram_mib": 7303.0}
+{"ts": 1796314830, "gpu_temp_c": 57.56, "mem_temp_c": null, "power_w": 130.9, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 91.0, "vram_mib": 7303.0}
+{"ts": 1796314831, "gpu_temp_c": 59.28, "mem_temp_c": null, "power_w": 145.19, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314832, "gpu_temp_c": 58.09, "mem_temp_c": null, "power_w": 144.28, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 39.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314833, "gpu_temp_c": 56.72, "mem_temp_c": null, "power_w": 122.09, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 40.0, "gpu_util": 75.0, "vram_mib": 7303.0}
+{"ts": 1796314834, "gpu_temp_c": 56.28, "mem_temp_c": null, "power_w": 105.5, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 40.0, "gpu_util": 100.0, "vram_mib": 7303.0}
+{"ts": 1796314835, "gpu_temp_c": 57.59, "mem_temp_c": null, "power_w": 127.02, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 40.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314837, "gpu_temp_c": 57.5, "mem_temp_c": null, "power_w": 126.92, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 40.0, "gpu_util": 83.0, "vram_mib": 7303.0}
+{"ts": 1796314838, "gpu_temp_c": 59.0, "mem_temp_c": null, "power_w": 142.32, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 40.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314839, "gpu_temp_c": 60.5, "mem_temp_c": null, "power_w": 159.39, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 40.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796314840, "gpu_temp_c": 60.91, "mem_temp_c": null, "power_w": 162.46, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 40.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314841, "gpu_temp_c": 58.78, "mem_temp_c": null, "power_w": 141.42, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 40.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314842, "gpu_temp_c": 58.03, "mem_temp_c": null, "power_w": 126.15, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 89.0, "vram_mib": 7303.0}
+{"ts": 1796314843, "gpu_temp_c": 58.91, "mem_temp_c": null, "power_w": 124.72, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796314844, "gpu_temp_c": 59.78, "mem_temp_c": null, "power_w": 139.95, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314845, "gpu_temp_c": 58.94, "mem_temp_c": null, "power_w": 136.82, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314847, "gpu_temp_c": 60.06, "mem_temp_c": null, "power_w": 142.94, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314848, "gpu_temp_c": 59.84, "mem_temp_c": null, "power_w": 147.92, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 91.0, "vram_mib": 7303.0}
+{"ts": 1796314849, "gpu_temp_c": 58.22, "mem_temp_c": null, "power_w": 138.8, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 100.0, "vram_mib": 7303.0}
+{"ts": 1796314850, "gpu_temp_c": 57.19, "mem_temp_c": null, "power_w": 103.62, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314851, "gpu_temp_c": 58.84, "mem_temp_c": null, "power_w": 123.03, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314852, "gpu_temp_c": 59.56, "mem_temp_c": null, "power_w": 142.29, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 90.0, "vram_mib": 7303.0}
+{"ts": 1796314853, "gpu_temp_c": 58.94, "mem_temp_c": null, "power_w": 132.69, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796314854, "gpu_temp_c": 59.12, "mem_temp_c": null, "power_w": 137.92, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314855, "gpu_temp_c": 59.81, "mem_temp_c": null, "power_w": 138.21, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314856, "gpu_temp_c": 60.66, "mem_temp_c": null, "power_w": 145.51, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314858, "gpu_temp_c": 59.28, "mem_temp_c": null, "power_w": 141.57, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796314859, "gpu_temp_c": 59.72, "mem_temp_c": null, "power_w": 132.34, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796314860, "gpu_temp_c": 58.47, "mem_temp_c": null, "power_w": 114.48, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314861, "gpu_temp_c": 59.31, "mem_temp_c": null, "power_w": 128.94, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314862, "gpu_temp_c": 60.97, "mem_temp_c": null, "power_w": 146.28, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314863, "gpu_temp_c": 61.91, "mem_temp_c": null, "power_w": 155.13, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314864, "gpu_temp_c": 60.56, "mem_temp_c": null, "power_w": 161.3, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 41.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314865, "gpu_temp_c": 59.56, "mem_temp_c": null, "power_w": 127.96, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 89.0, "vram_mib": 7303.0}
+{"ts": 1796314866, "gpu_temp_c": 60.59, "mem_temp_c": null, "power_w": 135.9, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796314868, "gpu_temp_c": 61.5, "mem_temp_c": null, "power_w": 144.5, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314869, "gpu_temp_c": 57.81, "mem_temp_c": null, "power_w": 122.74, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 71.0, "vram_mib": 7303.0}
+{"ts": 1796314870, "gpu_temp_c": 60.41, "mem_temp_c": null, "power_w": 130.9, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314871, "gpu_temp_c": 58.84, "mem_temp_c": null, "power_w": 141.26, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 84.0, "vram_mib": 7303.0}
+{"ts": 1796314872, "gpu_temp_c": 59.5, "mem_temp_c": null, "power_w": 117.93, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796314873, "gpu_temp_c": 59.06, "mem_temp_c": null, "power_w": 130.58, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 73.0, "vram_mib": 7303.0}
+{"ts": 1796314874, "gpu_temp_c": 59.0, "mem_temp_c": null, "power_w": 126.42, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314875, "gpu_temp_c": 59.56, "mem_temp_c": null, "power_w": 125.78, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796314876, "gpu_temp_c": 60.75, "mem_temp_c": null, "power_w": 133.2, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796314878, "gpu_temp_c": 59.47, "mem_temp_c": null, "power_w": 132.81, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 91.0, "vram_mib": 7303.0}
+{"ts": 1796314879, "gpu_temp_c": 60.28, "mem_temp_c": null, "power_w": 131.74, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314880, "gpu_temp_c": 60.5, "mem_temp_c": null, "power_w": 142.57, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314881, "gpu_temp_c": 62.22, "mem_temp_c": null, "power_w": 155.95, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314882, "gpu_temp_c": 59.53, "mem_temp_c": null, "power_w": 139.12, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 100.0, "vram_mib": 7303.0}
+{"ts": 1796314883, "gpu_temp_c": 60.06, "mem_temp_c": null, "power_w": 131.84, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 100.0, "vram_mib": 7303.0}
+{"ts": 1796314884, "gpu_temp_c": 58.22, "mem_temp_c": null, "power_w": 128.02, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314885, "gpu_temp_c": 59.44, "mem_temp_c": null, "power_w": 120.69, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314886, "gpu_temp_c": 60.5, "mem_temp_c": null, "power_w": 137.88, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796314888, "gpu_temp_c": 59.53, "mem_temp_c": null, "power_w": 136.34, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 74.0, "vram_mib": 7303.0}
+{"ts": 1796314889, "gpu_temp_c": 61.38, "mem_temp_c": null, "power_w": 142.51, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796314890, "gpu_temp_c": 62.94, "mem_temp_c": null, "power_w": 165.41, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314891, "gpu_temp_c": 61.38, "mem_temp_c": null, "power_w": 144.31, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314892, "gpu_temp_c": 59.94, "mem_temp_c": null, "power_w": 128.57, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314893, "gpu_temp_c": 59.94, "mem_temp_c": null, "power_w": 128.12, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314894, "gpu_temp_c": 59.66, "mem_temp_c": null, "power_w": 123.87, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314895, "gpu_temp_c": 60.81, "mem_temp_c": null, "power_w": 137.03, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314896, "gpu_temp_c": 59.72, "mem_temp_c": null, "power_w": 126.79, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 90.0, "vram_mib": 7303.0}
+{"ts": 1796314897, "gpu_temp_c": 61.38, "mem_temp_c": null, "power_w": 142.23, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 91.0, "vram_mib": 7303.0}
+{"ts": 1796314899, "gpu_temp_c": 60.69, "mem_temp_c": null, "power_w": 136.45, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314900, "gpu_temp_c": 59.81, "mem_temp_c": null, "power_w": 137.43, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314901, "gpu_temp_c": 59.19, "mem_temp_c": null, "power_w": 117.73, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 91.0, "vram_mib": 7303.0}
+{"ts": 1796314902, "gpu_temp_c": 59.5, "mem_temp_c": null, "power_w": 130.44, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314903, "gpu_temp_c": 60.44, "mem_temp_c": null, "power_w": 131.39, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314904, "gpu_temp_c": 59.88, "mem_temp_c": null, "power_w": 137.18, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314905, "gpu_temp_c": 60.88, "mem_temp_c": null, "power_w": 137.12, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796314906, "gpu_temp_c": 60.88, "mem_temp_c": null, "power_w": 132.07, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314907, "gpu_temp_c": 60.19, "mem_temp_c": null, "power_w": 129.74, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796314909, "gpu_temp_c": 59.06, "mem_temp_c": null, "power_w": 120.77, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314910, "gpu_temp_c": 60.72, "mem_temp_c": null, "power_w": 136.37, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796314911, "gpu_temp_c": 58.69, "mem_temp_c": null, "power_w": 106.2, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 100.0, "vram_mib": 7303.0}
+{"ts": 1796314912, "gpu_temp_c": 59.47, "mem_temp_c": null, "power_w": 122.06, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314913, "gpu_temp_c": 60.34, "mem_temp_c": null, "power_w": 133.58, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314914, "gpu_temp_c": 61.06, "mem_temp_c": null, "power_w": 149.01, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314915, "gpu_temp_c": 62.34, "mem_temp_c": null, "power_w": 152.62, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314916, "gpu_temp_c": 61.38, "mem_temp_c": null, "power_w": 145.93, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314917, "gpu_temp_c": 60.72, "mem_temp_c": null, "power_w": 130.27, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796314919, "gpu_temp_c": 60.34, "mem_temp_c": null, "power_w": 132.71, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 91.0, "vram_mib": 7303.0}
+{"ts": 1796314920, "gpu_temp_c": 61.16, "mem_temp_c": null, "power_w": 140.36, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314921, "gpu_temp_c": 60.19, "mem_temp_c": null, "power_w": 135.3, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314922, "gpu_temp_c": 61.09, "mem_temp_c": null, "power_w": 142.04, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314923, "gpu_temp_c": 62.03, "mem_temp_c": null, "power_w": 139.79, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314924, "gpu_temp_c": 60.5, "mem_temp_c": null, "power_w": 145.63, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314925, "gpu_temp_c": 58.53, "mem_temp_c": null, "power_w": 124.22, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314926, "gpu_temp_c": 59.09, "mem_temp_c": null, "power_w": 110.97, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 89.0, "vram_mib": 7303.0}
+{"ts": 1796314927, "gpu_temp_c": 60.78, "mem_temp_c": null, "power_w": 128.26, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796314928, "gpu_temp_c": 59.97, "mem_temp_c": null, "power_w": 135.04, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 87.0, "vram_mib": 7303.0}
+{"ts": 1796314930, "gpu_temp_c": 61.88, "mem_temp_c": null, "power_w": 143.71, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314931, "gpu_temp_c": 62.16, "mem_temp_c": null, "power_w": 153.8, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314932, "gpu_temp_c": 60.25, "mem_temp_c": null, "power_w": 136.17, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314933, "gpu_temp_c": 60.94, "mem_temp_c": null, "power_w": 128.8, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314934, "gpu_temp_c": 61.44, "mem_temp_c": null, "power_w": 140.8, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796314935, "gpu_temp_c": 59.75, "mem_temp_c": null, "power_w": 110.93, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314936, "gpu_temp_c": 60.59, "mem_temp_c": null, "power_w": 133.78, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314937, "gpu_temp_c": 61.09, "mem_temp_c": null, "power_w": 147.93, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314938, "gpu_temp_c": 63.12, "mem_temp_c": null, "power_w": 157.26, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314940, "gpu_temp_c": 63.72, "mem_temp_c": null, "power_w": 167.0, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314941, "gpu_temp_c": 63.0, "mem_temp_c": null, "power_w": 168.53, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314942, "gpu_temp_c": 61.69, "mem_temp_c": null, "power_w": 136.66, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314943, "gpu_temp_c": 61.16, "mem_temp_c": null, "power_w": 141.42, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314944, "gpu_temp_c": 61.44, "mem_temp_c": null, "power_w": 138.1, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314945, "gpu_temp_c": 61.69, "mem_temp_c": null, "power_w": 144.71, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796314946, "gpu_temp_c": 62.84, "mem_temp_c": null, "power_w": 145.95, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314947, "gpu_temp_c": 61.47, "mem_temp_c": null, "power_w": 148.29, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 86.0, "vram_mib": 7303.0}
+{"ts": 1796314948, "gpu_temp_c": 59.91, "mem_temp_c": null, "power_w": 118.66, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 100.0, "vram_mib": 7303.0}
+{"ts": 1796314950, "gpu_temp_c": 60.84, "mem_temp_c": null, "power_w": 115.35, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 91.0, "vram_mib": 7303.0}
+{"ts": 1796314951, "gpu_temp_c": 60.81, "mem_temp_c": null, "power_w": 131.01, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314952, "gpu_temp_c": 61.31, "mem_temp_c": null, "power_w": 135.4, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796314953, "gpu_temp_c": 61.12, "mem_temp_c": null, "power_w": 140.73, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314954, "gpu_temp_c": 62.16, "mem_temp_c": null, "power_w": 139.97, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314955, "gpu_temp_c": 61.62, "mem_temp_c": null, "power_w": 141.53, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 89.0, "vram_mib": 7303.0}
+{"ts": 1796314956, "gpu_temp_c": 60.75, "mem_temp_c": null, "power_w": 124.95, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314957, "gpu_temp_c": 59.44, "mem_temp_c": null, "power_w": 128.99, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 100.0, "vram_mib": 7303.0}
+{"ts": 1796314958, "gpu_temp_c": 59.34, "mem_temp_c": null, "power_w": 108.51, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 76.0, "vram_mib": 7303.0}
+{"ts": 1796314960, "gpu_temp_c": 58.84, "mem_temp_c": null, "power_w": 112.54, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 82.0, "vram_mib": 7303.0}
+{"ts": 1796314961, "gpu_temp_c": 60.41, "mem_temp_c": null, "power_w": 128.76, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 91.0, "vram_mib": 7303.0}
+{"ts": 1796314962, "gpu_temp_c": 61.78, "mem_temp_c": null, "power_w": 133.48, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314963, "gpu_temp_c": 60.06, "mem_temp_c": null, "power_w": 139.16, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 84.0, "vram_mib": 7303.0}
+{"ts": 1796314964, "gpu_temp_c": 61.22, "mem_temp_c": null, "power_w": 133.99, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314965, "gpu_temp_c": 60.47, "mem_temp_c": null, "power_w": 130.84, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796314966, "gpu_temp_c": 61.72, "mem_temp_c": null, "power_w": 139.07, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796314967, "gpu_temp_c": 61.38, "mem_temp_c": null, "power_w": 148.67, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314969, "gpu_temp_c": 62.47, "mem_temp_c": null, "power_w": 149.68, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314970, "gpu_temp_c": 61.5, "mem_temp_c": null, "power_w": 140.2, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314971, "gpu_temp_c": 61.78, "mem_temp_c": null, "power_w": 141.04, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314972, "gpu_temp_c": 62.03, "mem_temp_c": null, "power_w": 142.73, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314973, "gpu_temp_c": 63.09, "mem_temp_c": null, "power_w": 156.06, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314974, "gpu_temp_c": 59.5, "mem_temp_c": null, "power_w": 104.16, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314975, "gpu_temp_c": 59.97, "mem_temp_c": null, "power_w": 119.36, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314976, "gpu_temp_c": 61.69, "mem_temp_c": null, "power_w": 131.37, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796314977, "gpu_temp_c": 61.69, "mem_temp_c": null, "power_w": 139.91, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796314979, "gpu_temp_c": 60.16, "mem_temp_c": null, "power_w": 121.96, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314980, "gpu_temp_c": 61.28, "mem_temp_c": null, "power_w": 135.77, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314981, "gpu_temp_c": 61.41, "mem_temp_c": null, "power_w": 142.99, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796314982, "gpu_temp_c": 62.0, "mem_temp_c": null, "power_w": 146.77, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314983, "gpu_temp_c": 60.81, "mem_temp_c": null, "power_w": 137.09, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 85.0, "vram_mib": 7303.0}
+{"ts": 1796314984, "gpu_temp_c": 58.97, "mem_temp_c": null, "power_w": 119.77, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 87.0, "vram_mib": 7303.0}
+{"ts": 1796314985, "gpu_temp_c": 60.72, "mem_temp_c": null, "power_w": 124.56, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796314986, "gpu_temp_c": 60.59, "mem_temp_c": null, "power_w": 134.56, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314987, "gpu_temp_c": 61.47, "mem_temp_c": null, "power_w": 136.63, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314989, "gpu_temp_c": 61.91, "mem_temp_c": null, "power_w": 154.04, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314990, "gpu_temp_c": 60.69, "mem_temp_c": null, "power_w": 136.51, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796314991, "gpu_temp_c": 60.88, "mem_temp_c": null, "power_w": 122.71, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796314992, "gpu_temp_c": 60.47, "mem_temp_c": null, "power_w": 129.4, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 90.0, "vram_mib": 7303.0}
+{"ts": 1796314993, "gpu_temp_c": 61.5, "mem_temp_c": null, "power_w": 144.67, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796314994, "gpu_temp_c": 61.78, "mem_temp_c": null, "power_w": 143.56, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314995, "gpu_temp_c": 61.31, "mem_temp_c": null, "power_w": 136.24, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796314996, "gpu_temp_c": 61.62, "mem_temp_c": null, "power_w": 137.79, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796314997, "gpu_temp_c": 61.91, "mem_temp_c": null, "power_w": 146.77, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796314999, "gpu_temp_c": 59.34, "mem_temp_c": null, "power_w": 132.49, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 81.0, "vram_mib": 7303.0}
+{"ts": 1796315000, "gpu_temp_c": 60.25, "mem_temp_c": null, "power_w": 122.66, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796315001, "gpu_temp_c": 60.47, "mem_temp_c": null, "power_w": 136.21, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 91.0, "vram_mib": 7303.0}
+{"ts": 1796315002, "gpu_temp_c": 60.22, "mem_temp_c": null, "power_w": 124.2, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 81.0, "vram_mib": 7303.0}
+{"ts": 1796315003, "gpu_temp_c": 61.69, "mem_temp_c": null, "power_w": 136.57, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796315004, "gpu_temp_c": 60.97, "mem_temp_c": null, "power_w": 140.56, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796315005, "gpu_temp_c": 61.44, "mem_temp_c": null, "power_w": 137.37, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796315006, "gpu_temp_c": 62.09, "mem_temp_c": null, "power_w": 145.64, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796315007, "gpu_temp_c": 60.84, "mem_temp_c": null, "power_w": 132.32, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796315009, "gpu_temp_c": 59.81, "mem_temp_c": null, "power_w": 130.75, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796315010, "gpu_temp_c": 60.47, "mem_temp_c": null, "power_w": 123.39, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796315011, "gpu_temp_c": 61.12, "mem_temp_c": null, "power_w": 132.31, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796315012, "gpu_temp_c": 62.59, "mem_temp_c": null, "power_w": 150.13, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796315013, "gpu_temp_c": 62.72, "mem_temp_c": null, "power_w": 158.46, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 96.0, "vram_mib": 7303.0}
+{"ts": 1796315014, "gpu_temp_c": 60.91, "mem_temp_c": null, "power_w": 137.21, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796315015, "gpu_temp_c": 60.22, "mem_temp_c": null, "power_w": 122.63, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796315016, "gpu_temp_c": 60.34, "mem_temp_c": null, "power_w": 130.95, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796315017, "gpu_temp_c": 61.0, "mem_temp_c": null, "power_w": 128.73, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796315019, "gpu_temp_c": 61.47, "mem_temp_c": null, "power_w": 140.19, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796315020, "gpu_temp_c": 62.38, "mem_temp_c": null, "power_w": 153.2, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796315021, "gpu_temp_c": 62.0, "mem_temp_c": null, "power_w": 147.08, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796315022, "gpu_temp_c": 61.59, "mem_temp_c": null, "power_w": 133.45, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796315023, "gpu_temp_c": 60.44, "mem_temp_c": null, "power_w": 140.44, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796315024, "gpu_temp_c": 60.16, "mem_temp_c": null, "power_w": 113.31, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796315025, "gpu_temp_c": 60.81, "mem_temp_c": null, "power_w": 125.29, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 95.0, "vram_mib": 7303.0}
+{"ts": 1796315026, "gpu_temp_c": 61.22, "mem_temp_c": null, "power_w": 135.4, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796315027, "gpu_temp_c": 61.25, "mem_temp_c": null, "power_w": 139.64, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 92.0, "vram_mib": 7303.0}
+{"ts": 1796315029, "gpu_temp_c": 61.28, "mem_temp_c": null, "power_w": 141.14, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 94.0, "vram_mib": 7303.0}
+{"ts": 1796315030, "gpu_temp_c": 62.34, "mem_temp_c": null, "power_w": 146.58, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796315031, "gpu_temp_c": 59.81, "mem_temp_c": null, "power_w": 146.15, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 85.0, "vram_mib": 7303.0}
+{"ts": 1796315032, "gpu_temp_c": 61.34, "mem_temp_c": null, "power_w": 133.8, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 86.0, "vram_mib": 7303.0}
+{"ts": 1796315033, "gpu_temp_c": 60.16, "mem_temp_c": null, "power_w": 120.04, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 87.0, "vram_mib": 7303.0}
+{"ts": 1796315034, "gpu_temp_c": 59.41, "mem_temp_c": null, "power_w": 119.54, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 99.0, "vram_mib": 7303.0}
+{"ts": 1796315035, "gpu_temp_c": 60.56, "mem_temp_c": null, "power_w": 120.18, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796315036, "gpu_temp_c": 60.56, "mem_temp_c": null, "power_w": 134.89, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 93.0, "vram_mib": 7303.0}
+{"ts": 1796315037, "gpu_temp_c": 59.56, "mem_temp_c": null, "power_w": 132.91, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 81.0, "vram_mib": 7303.0}
+{"ts": 1796315039, "gpu_temp_c": 62.41, "mem_temp_c": null, "power_w": 149.68, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796315040, "gpu_temp_c": 63.22, "mem_temp_c": null, "power_w": 155.99, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796315041, "gpu_temp_c": 63.47, "mem_temp_c": null, "power_w": 165.34, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7303.0}
+{"ts": 1796315042, "gpu_temp_c": 62.31, "mem_temp_c": null, "power_w": 148.41, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 88.0, "vram_mib": 7303.0}
+{"ts": 1796315043, "gpu_temp_c": 60.59, "mem_temp_c": null, "power_w": 132.54, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 83.0, "vram_mib": 7303.0}
+{"ts": 1796315044, "gpu_temp_c": 62.34, "mem_temp_c": null, "power_w": 141.18, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 97.0, "vram_mib": 7303.0}
+{"ts": 1796315431, "gpu_temp_c": 49.12, "mem_temp_c": null, "power_w": 41.21, "sm_mhz": 1665.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 0.0, "vram_mib": 7319.0, "cpu_pkg_c": 57.0, "nvme_c": 46.85}
+{"ts": 1796315432, "gpu_temp_c": 56.53, "mem_temp_c": null, "power_w": 113.02, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 59.0, "nvme_c": 46.85}
+{"ts": 1796315433, "gpu_temp_c": 57.28, "mem_temp_c": null, "power_w": 132.29, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 82.0, "vram_mib": 7319.0, "cpu_pkg_c": 59.0, "nvme_c": 46.85}
+{"ts": 1796315434, "gpu_temp_c": 59.47, "mem_temp_c": null, "power_w": 156.28, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315435, "gpu_temp_c": 60.34, "mem_temp_c": null, "power_w": 158.73, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 59.0, "nvme_c": 46.85}
+{"ts": 1796315436, "gpu_temp_c": 60.19, "mem_temp_c": null, "power_w": 163.74, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315438, "gpu_temp_c": 58.91, "mem_temp_c": null, "power_w": 137.49, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315439, "gpu_temp_c": 61.44, "mem_temp_c": null, "power_w": 152.16, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315440, "gpu_temp_c": 61.09, "mem_temp_c": null, "power_w": 151.89, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315441, "gpu_temp_c": 60.03, "mem_temp_c": null, "power_w": 138.15, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 83.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315442, "gpu_temp_c": 60.5, "mem_temp_c": null, "power_w": 133.97, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315443, "gpu_temp_c": 60.69, "mem_temp_c": null, "power_w": 146.84, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 94.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315444, "gpu_temp_c": 60.19, "mem_temp_c": null, "power_w": 144.7, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315445, "gpu_temp_c": 58.56, "mem_temp_c": null, "power_w": 108.04, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 86.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315447, "gpu_temp_c": 58.34, "mem_temp_c": null, "power_w": 120.62, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315448, "gpu_temp_c": 60.38, "mem_temp_c": null, "power_w": 127.84, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315449, "gpu_temp_c": 60.41, "mem_temp_c": null, "power_w": 140.07, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315450, "gpu_temp_c": 60.16, "mem_temp_c": null, "power_w": 139.16, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315451, "gpu_temp_c": 60.03, "mem_temp_c": null, "power_w": 136.05, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315452, "gpu_temp_c": 59.66, "mem_temp_c": null, "power_w": 138.94, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315453, "gpu_temp_c": 60.53, "mem_temp_c": null, "power_w": 129.81, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315454, "gpu_temp_c": 60.88, "mem_temp_c": null, "power_w": 145.88, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315455, "gpu_temp_c": 58.81, "mem_temp_c": null, "power_w": 120.29, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315457, "gpu_temp_c": 60.62, "mem_temp_c": null, "power_w": 135.25, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315458, "gpu_temp_c": 61.94, "mem_temp_c": null, "power_w": 145.81, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315459, "gpu_temp_c": 58.81, "mem_temp_c": null, "power_w": 123.67, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315460, "gpu_temp_c": 60.41, "mem_temp_c": null, "power_w": 144.01, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 89.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315461, "gpu_temp_c": 61.47, "mem_temp_c": null, "power_w": 135.12, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 90.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315462, "gpu_temp_c": 61.75, "mem_temp_c": null, "power_w": 149.95, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 90.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315463, "gpu_temp_c": 62.31, "mem_temp_c": null, "power_w": 147.4, "sm_mhz": 1935.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315464, "gpu_temp_c": 62.0, "mem_temp_c": null, "power_w": 149.55, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315465, "gpu_temp_c": 62.34, "mem_temp_c": null, "power_w": 147.02, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 42.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315467, "gpu_temp_c": 62.47, "mem_temp_c": null, "power_w": 154.35, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 91.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315468, "gpu_temp_c": 61.0, "mem_temp_c": null, "power_w": 134.77, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 91.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315469, "gpu_temp_c": 62.78, "mem_temp_c": null, "power_w": 148.58, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315470, "gpu_temp_c": 59.78, "mem_temp_c": null, "power_w": 135.17, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315471, "gpu_temp_c": 59.47, "mem_temp_c": null, "power_w": 107.96, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315472, "gpu_temp_c": 60.47, "mem_temp_c": null, "power_w": 126.42, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 86.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315473, "gpu_temp_c": 61.41, "mem_temp_c": null, "power_w": 133.6, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315474, "gpu_temp_c": 61.41, "mem_temp_c": null, "power_w": 144.5, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315475, "gpu_temp_c": 59.94, "mem_temp_c": null, "power_w": 137.02, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 79.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315477, "gpu_temp_c": 60.84, "mem_temp_c": null, "power_w": 118.47, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315478, "gpu_temp_c": 61.97, "mem_temp_c": null, "power_w": 140.51, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315479, "gpu_temp_c": 61.03, "mem_temp_c": null, "power_w": 127.88, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 82.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315480, "gpu_temp_c": 59.06, "mem_temp_c": null, "power_w": 125.84, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 75.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315481, "gpu_temp_c": 59.25, "mem_temp_c": null, "power_w": 113.56, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315482, "gpu_temp_c": 61.34, "mem_temp_c": null, "power_w": 132.97, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315483, "gpu_temp_c": 61.0, "mem_temp_c": null, "power_w": 138.71, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 89.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315484, "gpu_temp_c": 63.41, "mem_temp_c": null, "power_w": 154.18, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315485, "gpu_temp_c": 63.84, "mem_temp_c": null, "power_w": 166.4, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315487, "gpu_temp_c": 60.56, "mem_temp_c": null, "power_w": 137.63, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315488, "gpu_temp_c": 62.22, "mem_temp_c": null, "power_w": 138.9, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315489, "gpu_temp_c": 62.38, "mem_temp_c": null, "power_w": 141.37, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315490, "gpu_temp_c": 61.44, "mem_temp_c": null, "power_w": 143.82, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 88.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315491, "gpu_temp_c": 63.44, "mem_temp_c": null, "power_w": 158.7, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 43.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315492, "gpu_temp_c": 62.03, "mem_temp_c": null, "power_w": 154.03, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315493, "gpu_temp_c": 60.38, "mem_temp_c": null, "power_w": 138.27, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315494, "gpu_temp_c": 60.72, "mem_temp_c": null, "power_w": 112.27, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315495, "gpu_temp_c": 61.41, "mem_temp_c": null, "power_w": 129.04, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315497, "gpu_temp_c": 62.03, "mem_temp_c": null, "power_w": 137.2, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315498, "gpu_temp_c": 61.5, "mem_temp_c": null, "power_w": 140.8, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315499, "gpu_temp_c": 62.06, "mem_temp_c": null, "power_w": 145.04, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315500, "gpu_temp_c": 61.16, "mem_temp_c": null, "power_w": 122.09, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315501, "gpu_temp_c": 61.66, "mem_temp_c": null, "power_w": 134.48, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315502, "gpu_temp_c": 61.16, "mem_temp_c": null, "power_w": 134.71, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 90.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315503, "gpu_temp_c": 59.78, "mem_temp_c": null, "power_w": 113.6, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 88.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315504, "gpu_temp_c": 60.12, "mem_temp_c": null, "power_w": 116.39, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 87.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315505, "gpu_temp_c": 61.22, "mem_temp_c": null, "power_w": 133.42, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315507, "gpu_temp_c": 62.59, "mem_temp_c": null, "power_w": 142.46, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315508, "gpu_temp_c": 61.03, "mem_temp_c": null, "power_w": 146.12, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315509, "gpu_temp_c": 63.34, "mem_temp_c": null, "power_w": 149.23, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315510, "gpu_temp_c": 64.22, "mem_temp_c": null, "power_w": 166.71, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315511, "gpu_temp_c": 64.72, "mem_temp_c": null, "power_w": 167.02, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315512, "gpu_temp_c": 63.09, "mem_temp_c": null, "power_w": 154.16, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315513, "gpu_temp_c": 64.34, "mem_temp_c": null, "power_w": 153.62, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315514, "gpu_temp_c": 61.5, "mem_temp_c": null, "power_w": 155.31, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315516, "gpu_temp_c": 60.75, "mem_temp_c": null, "power_w": 114.29, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315517, "gpu_temp_c": 62.59, "mem_temp_c": null, "power_w": 133.51, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315518, "gpu_temp_c": 63.09, "mem_temp_c": null, "power_w": 140.68, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 94.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315519, "gpu_temp_c": 62.34, "mem_temp_c": null, "power_w": 144.6, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 44.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315520, "gpu_temp_c": 61.5, "mem_temp_c": null, "power_w": 129.06, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315521, "gpu_temp_c": 61.22, "mem_temp_c": null, "power_w": 130.76, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315522, "gpu_temp_c": 62.25, "mem_temp_c": null, "power_w": 131.38, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315523, "gpu_temp_c": 62.66, "mem_temp_c": null, "power_w": 135.0, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 60.0, "nvme_c": 46.85}
+{"ts": 1796315524, "gpu_temp_c": 60.03, "mem_temp_c": null, "power_w": 110.9, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315525, "gpu_temp_c": 59.69, "mem_temp_c": null, "power_w": 118.52, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315527, "gpu_temp_c": 60.81, "mem_temp_c": null, "power_w": 129.54, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315528, "gpu_temp_c": 61.31, "mem_temp_c": null, "power_w": 132.36, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 88.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315529, "gpu_temp_c": 61.34, "mem_temp_c": null, "power_w": 129.74, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315530, "gpu_temp_c": 63.0, "mem_temp_c": null, "power_w": 151.07, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315531, "gpu_temp_c": 64.0, "mem_temp_c": null, "power_w": 155.76, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315532, "gpu_temp_c": 62.88, "mem_temp_c": null, "power_w": 162.48, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 94.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315533, "gpu_temp_c": 62.12, "mem_temp_c": null, "power_w": 150.99, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315534, "gpu_temp_c": 62.38, "mem_temp_c": null, "power_w": 136.0, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315535, "gpu_temp_c": 61.81, "mem_temp_c": null, "power_w": 137.64, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315537, "gpu_temp_c": 60.59, "mem_temp_c": null, "power_w": 114.77, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315538, "gpu_temp_c": 62.25, "mem_temp_c": null, "power_w": 137.18, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 90.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315539, "gpu_temp_c": 60.12, "mem_temp_c": null, "power_w": 130.27, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315540, "gpu_temp_c": 60.56, "mem_temp_c": null, "power_w": 113.24, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315541, "gpu_temp_c": 61.19, "mem_temp_c": null, "power_w": 130.61, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315542, "gpu_temp_c": 60.91, "mem_temp_c": null, "power_w": 124.0, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315543, "gpu_temp_c": 62.28, "mem_temp_c": null, "power_w": 140.89, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315544, "gpu_temp_c": 62.44, "mem_temp_c": null, "power_w": 146.51, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315545, "gpu_temp_c": 62.94, "mem_temp_c": null, "power_w": 142.35, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315547, "gpu_temp_c": 62.34, "mem_temp_c": null, "power_w": 139.22, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315548, "gpu_temp_c": 63.19, "mem_temp_c": null, "power_w": 146.99, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315549, "gpu_temp_c": 59.91, "mem_temp_c": null, "power_w": 124.9, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315550, "gpu_temp_c": 61.81, "mem_temp_c": null, "power_w": 137.09, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315551, "gpu_temp_c": 63.16, "mem_temp_c": null, "power_w": 151.55, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315552, "gpu_temp_c": 63.38, "mem_temp_c": null, "power_w": 154.95, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315553, "gpu_temp_c": 62.81, "mem_temp_c": null, "power_w": 161.52, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315554, "gpu_temp_c": 61.66, "mem_temp_c": null, "power_w": 126.57, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 90.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315556, "gpu_temp_c": 61.56, "mem_temp_c": null, "power_w": 131.6, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 87.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315557, "gpu_temp_c": 62.97, "mem_temp_c": null, "power_w": 146.24, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315558, "gpu_temp_c": 63.84, "mem_temp_c": null, "power_w": 159.65, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315559, "gpu_temp_c": 62.44, "mem_temp_c": null, "power_w": 136.69, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 94.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315560, "gpu_temp_c": 63.69, "mem_temp_c": null, "power_w": 147.22, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315561, "gpu_temp_c": 63.75, "mem_temp_c": null, "power_w": 154.72, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315562, "gpu_temp_c": 60.69, "mem_temp_c": null, "power_w": 143.65, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315563, "gpu_temp_c": 60.75, "mem_temp_c": null, "power_w": 108.81, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 89.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315565, "gpu_temp_c": 59.97, "mem_temp_c": null, "power_w": 116.13, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315566, "gpu_temp_c": 60.97, "mem_temp_c": null, "power_w": 125.93, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315567, "gpu_temp_c": 62.22, "mem_temp_c": null, "power_w": 145.7, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315568, "gpu_temp_c": 62.44, "mem_temp_c": null, "power_w": 140.44, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315569, "gpu_temp_c": 61.75, "mem_temp_c": null, "power_w": 138.78, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315570, "gpu_temp_c": 62.75, "mem_temp_c": null, "power_w": 144.71, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315571, "gpu_temp_c": 62.09, "mem_temp_c": null, "power_w": 130.36, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315572, "gpu_temp_c": 60.22, "mem_temp_c": null, "power_w": 127.1, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315573, "gpu_temp_c": 60.09, "mem_temp_c": null, "power_w": 105.44, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315575, "gpu_temp_c": 60.97, "mem_temp_c": null, "power_w": 130.43, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 88.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315576, "gpu_temp_c": 61.69, "mem_temp_c": null, "power_w": 140.57, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315577, "gpu_temp_c": 63.09, "mem_temp_c": null, "power_w": 162.04, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315578, "gpu_temp_c": 64.28, "mem_temp_c": null, "power_w": 167.4, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315579, "gpu_temp_c": 62.62, "mem_temp_c": null, "power_w": 148.82, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315580, "gpu_temp_c": 60.41, "mem_temp_c": null, "power_w": 130.65, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315581, "gpu_temp_c": 61.31, "mem_temp_c": null, "power_w": 142.82, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315582, "gpu_temp_c": 62.41, "mem_temp_c": null, "power_w": 134.24, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 94.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315583, "gpu_temp_c": 62.94, "mem_temp_c": null, "power_w": 139.89, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315585, "gpu_temp_c": 62.97, "mem_temp_c": null, "power_w": 146.75, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315586, "gpu_temp_c": 63.16, "mem_temp_c": null, "power_w": 145.26, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315587, "gpu_temp_c": 60.75, "mem_temp_c": null, "power_w": 143.08, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315588, "gpu_temp_c": 60.84, "mem_temp_c": null, "power_w": 120.08, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 89.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315589, "gpu_temp_c": 61.53, "mem_temp_c": null, "power_w": 136.05, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315590, "gpu_temp_c": 61.38, "mem_temp_c": null, "power_w": 140.94, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315591, "gpu_temp_c": 62.22, "mem_temp_c": null, "power_w": 139.82, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315592, "gpu_temp_c": 62.88, "mem_temp_c": null, "power_w": 148.71, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 94.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315594, "gpu_temp_c": 61.31, "mem_temp_c": null, "power_w": 139.23, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315595, "gpu_temp_c": 61.88, "mem_temp_c": null, "power_w": 132.14, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315596, "gpu_temp_c": 62.78, "mem_temp_c": null, "power_w": 147.21, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315597, "gpu_temp_c": 59.66, "mem_temp_c": null, "power_w": 122.07, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 82.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315598, "gpu_temp_c": 61.34, "mem_temp_c": null, "power_w": 127.76, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315599, "gpu_temp_c": 62.25, "mem_temp_c": null, "power_w": 136.87, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315600, "gpu_temp_c": 63.5, "mem_temp_c": null, "power_w": 155.69, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315601, "gpu_temp_c": 62.47, "mem_temp_c": null, "power_w": 153.92, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315602, "gpu_temp_c": 62.38, "mem_temp_c": null, "power_w": 131.23, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315604, "gpu_temp_c": 61.84, "mem_temp_c": null, "power_w": 138.32, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315605, "gpu_temp_c": 61.38, "mem_temp_c": null, "power_w": 136.8, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315606, "gpu_temp_c": 61.38, "mem_temp_c": null, "power_w": 126.31, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315607, "gpu_temp_c": 61.78, "mem_temp_c": null, "power_w": 136.68, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 90.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315608, "gpu_temp_c": 62.91, "mem_temp_c": null, "power_w": 152.79, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315609, "gpu_temp_c": 62.88, "mem_temp_c": null, "power_w": 150.52, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315610, "gpu_temp_c": 61.5, "mem_temp_c": null, "power_w": 138.69, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 84.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315611, "gpu_temp_c": 61.28, "mem_temp_c": null, "power_w": 122.1, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 65.0, "nvme_c": 46.85}
+{"ts": 1796315613, "gpu_temp_c": 61.38, "mem_temp_c": null, "power_w": 116.01, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315614, "gpu_temp_c": 62.25, "mem_temp_c": null, "power_w": 136.68, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315615, "gpu_temp_c": 61.44, "mem_temp_c": null, "power_w": 130.83, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 90.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315616, "gpu_temp_c": 60.94, "mem_temp_c": null, "power_w": 131.4, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315617, "gpu_temp_c": 61.94, "mem_temp_c": null, "power_w": 133.54, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315618, "gpu_temp_c": 61.53, "mem_temp_c": null, "power_w": 133.2, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315619, "gpu_temp_c": 63.06, "mem_temp_c": null, "power_w": 148.67, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315620, "gpu_temp_c": 61.94, "mem_temp_c": null, "power_w": 131.75, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315621, "gpu_temp_c": 59.84, "mem_temp_c": null, "power_w": 118.34, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 89.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315623, "gpu_temp_c": 61.84, "mem_temp_c": null, "power_w": 137.71, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315624, "gpu_temp_c": 63.44, "mem_temp_c": null, "power_w": 151.71, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315625, "gpu_temp_c": 63.91, "mem_temp_c": null, "power_w": 161.07, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315626, "gpu_temp_c": 63.12, "mem_temp_c": null, "power_w": 151.88, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315627, "gpu_temp_c": 61.41, "mem_temp_c": null, "power_w": 129.06, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315628, "gpu_temp_c": 62.41, "mem_temp_c": null, "power_w": 130.46, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315629, "gpu_temp_c": 62.69, "mem_temp_c": null, "power_w": 142.66, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315630, "gpu_temp_c": 62.56, "mem_temp_c": null, "power_w": 138.63, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315631, "gpu_temp_c": 62.97, "mem_temp_c": null, "power_w": 143.41, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 94.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315633, "gpu_temp_c": 62.38, "mem_temp_c": null, "power_w": 142.47, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315634, "gpu_temp_c": 63.53, "mem_temp_c": null, "power_w": 149.5, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 65.0, "nvme_c": 46.85}
+{"ts": 1796315635, "gpu_temp_c": 59.53, "mem_temp_c": null, "power_w": 102.56, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 75.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315636, "gpu_temp_c": 60.66, "mem_temp_c": null, "power_w": 122.61, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315637, "gpu_temp_c": 61.69, "mem_temp_c": null, "power_w": 141.24, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 94.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315638, "gpu_temp_c": 61.84, "mem_temp_c": null, "power_w": 137.94, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315639, "gpu_temp_c": 61.75, "mem_temp_c": null, "power_w": 136.57, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315640, "gpu_temp_c": 62.56, "mem_temp_c": null, "power_w": 139.76, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315641, "gpu_temp_c": 61.53, "mem_temp_c": null, "power_w": 145.35, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315643, "gpu_temp_c": 62.31, "mem_temp_c": null, "power_w": 129.48, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315644, "gpu_temp_c": 59.84, "mem_temp_c": null, "power_w": 127.12, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315645, "gpu_temp_c": 60.56, "mem_temp_c": null, "power_w": 114.33, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315646, "gpu_temp_c": 61.41, "mem_temp_c": null, "power_w": 126.03, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315647, "gpu_temp_c": 61.06, "mem_temp_c": null, "power_w": 137.2, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315648, "gpu_temp_c": 63.03, "mem_temp_c": null, "power_w": 144.75, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315649, "gpu_temp_c": 64.03, "mem_temp_c": null, "power_w": 166.45, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315650, "gpu_temp_c": 64.53, "mem_temp_c": null, "power_w": 164.46, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315651, "gpu_temp_c": 63.38, "mem_temp_c": null, "power_w": 146.18, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315653, "gpu_temp_c": 61.75, "mem_temp_c": null, "power_w": 143.44, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315654, "gpu_temp_c": 61.75, "mem_temp_c": null, "power_w": 128.23, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315655, "gpu_temp_c": 62.53, "mem_temp_c": null, "power_w": 138.96, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315656, "gpu_temp_c": 61.88, "mem_temp_c": null, "power_w": 138.46, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315657, "gpu_temp_c": 61.34, "mem_temp_c": null, "power_w": 138.92, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315658, "gpu_temp_c": 59.28, "mem_temp_c": null, "power_w": 122.4, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 89.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315659, "gpu_temp_c": 61.06, "mem_temp_c": null, "power_w": 120.02, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 89.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315660, "gpu_temp_c": 61.59, "mem_temp_c": null, "power_w": 135.26, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315662, "gpu_temp_c": 61.78, "mem_temp_c": null, "power_w": 138.12, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 90.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315663, "gpu_temp_c": 63.12, "mem_temp_c": null, "power_w": 145.89, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315664, "gpu_temp_c": 62.25, "mem_temp_c": null, "power_w": 154.82, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315665, "gpu_temp_c": 62.19, "mem_temp_c": null, "power_w": 129.24, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 65.0, "nvme_c": 46.85}
+{"ts": 1796315666, "gpu_temp_c": 62.94, "mem_temp_c": null, "power_w": 147.18, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315667, "gpu_temp_c": 62.09, "mem_temp_c": null, "power_w": 135.78, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 88.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315668, "gpu_temp_c": 59.72, "mem_temp_c": null, "power_w": 121.65, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 94.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315669, "gpu_temp_c": 62.81, "mem_temp_c": null, "power_w": 139.41, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315670, "gpu_temp_c": 63.47, "mem_temp_c": null, "power_w": 149.09, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315672, "gpu_temp_c": 61.84, "mem_temp_c": null, "power_w": 134.46, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 86.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315673, "gpu_temp_c": 63.78, "mem_temp_c": null, "power_w": 143.81, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315674, "gpu_temp_c": 64.44, "mem_temp_c": null, "power_w": 164.33, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315675, "gpu_temp_c": 64.78, "mem_temp_c": null, "power_w": 168.49, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315676, "gpu_temp_c": 63.66, "mem_temp_c": null, "power_w": 153.57, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315677, "gpu_temp_c": 64.0, "mem_temp_c": null, "power_w": 156.52, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315678, "gpu_temp_c": 62.09, "mem_temp_c": null, "power_w": 124.61, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 90.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315679, "gpu_temp_c": 62.25, "mem_temp_c": null, "power_w": 139.19, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 94.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315680, "gpu_temp_c": 62.69, "mem_temp_c": null, "power_w": 130.26, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315682, "gpu_temp_c": 61.97, "mem_temp_c": null, "power_w": 136.51, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315683, "gpu_temp_c": 61.22, "mem_temp_c": null, "power_w": 118.38, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 88.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315684, "gpu_temp_c": 62.69, "mem_temp_c": null, "power_w": 136.49, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315685, "gpu_temp_c": 63.06, "mem_temp_c": null, "power_w": 145.99, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315686, "gpu_temp_c": 63.53, "mem_temp_c": null, "power_w": 149.47, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315687, "gpu_temp_c": 62.5, "mem_temp_c": null, "power_w": 134.81, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315688, "gpu_temp_c": 61.25, "mem_temp_c": null, "power_w": 131.75, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315689, "gpu_temp_c": 62.53, "mem_temp_c": null, "power_w": 140.0, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315691, "gpu_temp_c": 61.47, "mem_temp_c": null, "power_w": 135.96, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 91.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315692, "gpu_temp_c": 62.06, "mem_temp_c": null, "power_w": 134.62, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315693, "gpu_temp_c": 60.47, "mem_temp_c": null, "power_w": 111.84, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 90.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315694, "gpu_temp_c": 62.5, "mem_temp_c": null, "power_w": 140.29, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315695, "gpu_temp_c": 62.66, "mem_temp_c": null, "power_w": 145.65, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315696, "gpu_temp_c": 64.66, "mem_temp_c": null, "power_w": 161.43, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 61.0, "nvme_c": 46.85}
+{"ts": 1796315697, "gpu_temp_c": 65.03, "mem_temp_c": null, "power_w": 169.14, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315698, "gpu_temp_c": 65.66, "mem_temp_c": null, "power_w": 171.36, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315699, "gpu_temp_c": 65.19, "mem_temp_c": null, "power_w": 168.94, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315701, "gpu_temp_c": 65.03, "mem_temp_c": null, "power_w": 159.55, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 94.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315702, "gpu_temp_c": 62.91, "mem_temp_c": null, "power_w": 145.59, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 95.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315703, "gpu_temp_c": 61.31, "mem_temp_c": null, "power_w": 133.22, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315704, "gpu_temp_c": 62.41, "mem_temp_c": null, "power_w": 121.64, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315705, "gpu_temp_c": 62.94, "mem_temp_c": null, "power_w": 133.0, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 94.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315706, "gpu_temp_c": 62.03, "mem_temp_c": null, "power_w": 121.79, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315707, "gpu_temp_c": 62.16, "mem_temp_c": null, "power_w": 137.61, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 87.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315708, "gpu_temp_c": 63.56, "mem_temp_c": null, "power_w": 144.28, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 65.0, "nvme_c": 46.85}
+{"ts": 1796315709, "gpu_temp_c": 63.12, "mem_temp_c": null, "power_w": 150.55, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 65.0, "nvme_c": 46.85}
+{"ts": 1796315711, "gpu_temp_c": 62.78, "mem_temp_c": null, "power_w": 147.95, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 90.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315712, "gpu_temp_c": 61.41, "mem_temp_c": null, "power_w": 135.62, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315713, "gpu_temp_c": 59.94, "mem_temp_c": null, "power_w": 127.12, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 97.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315714, "gpu_temp_c": 61.53, "mem_temp_c": null, "power_w": 109.39, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 100.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315715, "gpu_temp_c": 62.34, "mem_temp_c": null, "power_w": 138.7, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 98.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315716, "gpu_temp_c": 63.94, "mem_temp_c": null, "power_w": 151.36, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 45.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315717, "gpu_temp_c": 63.0, "mem_temp_c": null, "power_w": 159.44, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315718, "gpu_temp_c": 62.31, "mem_temp_c": null, "power_w": 136.22, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 83.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315720, "gpu_temp_c": 62.44, "mem_temp_c": null, "power_w": 131.96, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 92.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315721, "gpu_temp_c": 62.47, "mem_temp_c": null, "power_w": 138.51, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315722, "gpu_temp_c": 62.47, "mem_temp_c": null, "power_w": 138.97, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 86.0, "vram_mib": 7319.0, "cpu_pkg_c": 62.0, "nvme_c": 46.85}
+{"ts": 1796315723, "gpu_temp_c": 62.41, "mem_temp_c": null, "power_w": 131.29, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 82.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315724, "gpu_temp_c": 62.25, "mem_temp_c": null, "power_w": 147.66, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 87.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315725, "gpu_temp_c": 63.97, "mem_temp_c": null, "power_w": 141.21, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315726, "gpu_temp_c": 64.47, "mem_temp_c": null, "power_w": 167.7, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315727, "gpu_temp_c": 60.88, "mem_temp_c": null, "power_w": 135.03, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 99.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315728, "gpu_temp_c": 61.41, "mem_temp_c": null, "power_w": 115.55, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 91.0, "vram_mib": 7319.0, "cpu_pkg_c": 64.0, "nvme_c": 46.85}
+{"ts": 1796315730, "gpu_temp_c": 62.09, "mem_temp_c": null, "power_w": 129.15, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 93.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}
+{"ts": 1796315731, "gpu_temp_c": 62.75, "mem_temp_c": null, "power_w": 136.97, "sm_mhz": 1920.0, "mem_mhz": 6801.0, "fan_pct": 46.0, "gpu_util": 96.0, "vram_mib": 7319.0, "cpu_pkg_c": 63.0, "nvme_c": 46.85}

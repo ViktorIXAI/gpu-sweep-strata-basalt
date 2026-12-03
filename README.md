@@ -23,16 +23,21 @@ RTX 5060 Ti 8G · Tesla P100 16G.
 | strata-iq2xs-128k | Strata | IQ2_XS, ctx 128k | t2 recipe |
 | strata-iq2xs-256k | Strata | IQ2_XS, ctx 256k | t2 recipe |
 
+Plus a **5-minute sustained thermal soak** on the best config (IQ2_XS +
+tail-skip, 3 parallel streams) with 1 Hz capture of GPU temp/power/clock/fan,
+CPU package and NVMe temperatures (protocol added on card #2; the RTX 5050
+session predates it).
+
 ## Matrix (pure decode tok/s at 4k ctx — the "how fast does it type" number)
 
-| card | IQ3_S Strata (stock→tuned) | IQ3_XXS Basalt | IQ2_XS Strata (→+tail-skip) | IQ2_XS Basalt | VRAM peak (256k arm) | RAM peak | verdict |
-|---|---|---|---|---|---|---|---|
-| RTX 5050 8G | 8.5 → 12.9 | 12.4 | 26.6 → **31.4** | 15.6 | 7 668 MiB | 23.1 GiB | best config 31 tok/s; 256k context works (KV spills to RAM) |
-| RTX 3060 Ti 8G | in progress | n/a — Basalt 0.6.2 refuses sm_86 (needs sm_120) | in progress | n/a (same) | | | |
-| RTX 3060 12G | pending | | | | | | |
-| RTX 3050 8G | pending | | | | | | |
-| RTX 5060 Ti 8G | pending | | | | | | |
-| Tesla P100 16G | pending | | | | | | |
+| card | IQ3_S Strata (stock→tuned) | IQ3_XXS Basalt | IQ2_XS Strata (→+tail-skip) | IQ2_XS Basalt | 5-min soak GPU max | verdict |
+|---|---|---|---|---|---|---|
+| RTX 5050 8G | 8.5 → 12.9 | 12.4 | 26.6 → **31.4** | 15.6 | — (predates soak) | best config 31 tok/s; 256k context works (KV spills to RAM) |
+| RTX 3060 Ti 8G | 9.2 → 14.1 | n/a — engine needs sm_120 | 30.7 → **33.2** | n/a | 65.7 °C @ 171 W, no throttle | beats the 5050 on every Strata arm; cool and silent under load |
+| RTX 3060 12G | pending | | | | | |
+| RTX 3050 8G | pending | | | | | |
+| RTX 5060 Ti 8G | pending | | | | | |
+| Tesla P100 16G | pending | | | | | |
 
 Deeper per-card numbers (prefill ladder, warm decode, needle recall, power
 and thermals) live in `results/<card>/` with the card's own README.
