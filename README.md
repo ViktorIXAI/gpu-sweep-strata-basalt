@@ -35,7 +35,7 @@ session predates it).
 | RTX 5050 8G | 8.5 → 12.9 | 12.4 | 26.6 → **31.4** | 15.6 | — (predates soak) | best config 31 tok/s; 256k context works (KV spills to RAM) |
 | RTX 3060 Ti 8G | 9.2 → 14.1 | n/a — engine needs sm_120 | 30.7 → **33.2** | n/a | 65.7 °C @ 171 W, no throttle | beats the 5050 on every Strata arm; cool and silent under load |
 | RTX 3060 12G | pending | | | | | |
-| RTX 3050 8G | in progress | n/a (engine needs sm_120) | in progress | n/a | | |
+| RTX 3050 8G | 8.4 → 12.5 | n/a — engine needs sm_120 | 24.3 → **25.7** | n/a | 63.5 °C @ 110 W, no throttle | slowest of the 8 GB set, but ~80% of the 5050 result at 60% of its power; 256k fits too |
 | RTX 5060 Ti 8G | pending | | | | | |
 | Tesla P100 16G | pending | | | | | |
 
@@ -45,3 +45,5 @@ and thermals) live in `results/<card>/` with the card's own README.
 ## Results folders
 
 - `results/rtx5050/` — complete, see its README for full tables.
+- `results/rtx3060ti/` — complete (Basalt arms n/a, engine requires sm_120).
+- `results/rtx3050/` — complete (Basalt arms n/a; double-chain anomaly discarded, clean pass published).
