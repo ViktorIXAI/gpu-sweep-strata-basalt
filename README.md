@@ -39,7 +39,7 @@ session predates it).
 | RTX 3060 Ti 8G | 9.2 → 14.1 | n/a — engine needs sm_120 | 30.7 → **33.2** | n/a | 65.7 °C @ 171 W, no throttle | beats the 5050 on every Strata arm; cool and silent under load |
 | RTX 3060 12G | pending | | | | | |
 | RTX 3050 8G | 8.4 → 12.5 | n/a — engine needs sm_120 | 24.3 → **25.7** | n/a | 63.5 °C @ 110 W, no throttle | slowest of the 8 GB set, but ~80% of the 5050 result at 60% of its power; 256k fits too |
-| RTX 5060 Ti 8G | running (rig rev 2!) | full pass (sm_120) | running | running | | |
+| RTX 5060 Ti 8G | 15.1 → 21.3 | 24.9 | 37.1 → **40.1** | 26.1 | 65.4 °C @ 128 W, no throttle | **park record**; measured on rig rev 2 (64 GB dual-channel) — see rig-config.md |
 | Tesla P100 16G | pending | | | | | |
 
 Deeper per-card numbers (prefill ladder, warm decode, needle recall, power
