@@ -1,0 +1,77 @@
+[strata] Last time, Strata did not end normally (the window was closed hard, the power went off, or the computer ran out of memory). Your files are fine and this start goes on as usual. If it stops again while loading, close other programs and start again.
+loading the model (the first start takes a minute or two) ...
+[strata] drafting: DFlash2 alone (--draft dflash2, --draft-conf 0.8)
+[strata] drafting: draft vocabulary: draft_vocab.bin (the default)
+[strata] qwen3.8-flash-next-custom-iq2-xs-256k on this 8 GB card: short of GPU memory: more is read from RAM and the SSD, expect it to be slower (KV window 8192 tokens in VRAM, the rest read from RAM)
+[strata] starting the engine: reading the model's weights ...
+[strata] memory guard: freed 10 GB of memory that still held copies of this model's files from an earlier start, so that loading does not run short of memory and a memory guard of this computer (such as systemd-oomd) does not end the container
+[strata] loading the most-used experts into RAM (up to 16 GiB; the rest are read from the model files as needed) and locking part of them for the GPU.
+         YOUR PC CAN BE SLOW OR STOP RESPONDING FOR 1-3 MINUTES NOW - this is normal.
+         Please wait and don't close this window; the server says when it is ready.
+[strata] filling the GPU's expert cache (1395 experts, 1.89 GiB of VRAM) ...
+[strata] almost ready ...
+[strata] still starting (32 s) - please wait ...
+ready: http://127.0.0.1:8080/v1  (OpenAI: /v1/chat/completions, Anthropic: /v1/messages, context 262144 tokens)
+       open http://127.0.0.1:8080/ in a browser to chat; close this window to stop the model
+       from other devices: http://<LAN-IPv4>:8080/   (API: http://<LAN-IPv4>:8080/v1)
+       WARNING: no API key: anyone who can reach port 8080 can use the model. Add an API key to keep others out.
+[strata] reading the prompt: 94,783 tokens, 10 s so far
+[strata] reading the prompt: 6,912 of 94,783 tokens, 20 s so far
+[strata] reading the prompt: 9,216 of 94,783 tokens, 23 s so far
+[strata] reading the prompt: 13,824 of 94,783 tokens, 33 s so far
+[strata] reading the prompt: 23,040 of 94,783 tokens, 44 s so far
+[strata] reading the prompt: 29,952 of 94,783 tokens, 53 s so far
+[strata] reading the prompt: 36,864 of 94,783 tokens, 63 s so far
+[strata] reading the prompt: 43,776 of 94,783 tokens, 73 s so far
+[strata] reading the prompt: 50,688 of 94,783 tokens, 83 s so far
+[strata] reading the prompt: 55,296 of 94,783 tokens, 93 s so far
+[strata] reading the prompt: 62,208 of 94,783 tokens, 103 s so far
+[strata] reading the prompt: 71,424 of 94,783 tokens, 113 s so far
+[strata] reading the prompt: 78,336 of 94,783 tokens, 123 s so far
+[strata] reading the prompt: 82,944 of 94,783 tokens, 133 s so far
+[strata] reading the prompt: 92,160 of 94,783 tokens, 143 s so far
+[strata] reading the prompt: 94,782 of 94,783 tokens, 146 s so far
+[strata] done: 8 tokens in 146 s (21.8 tok/s) (length, cancel=False), expert cache 66.8% hit (+0.4% of the routed experts over PCIe)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 32 of max 60 tokens, 38.9 tok/s, 1 s
+[strata] done: 60 tokens in 2 s (39.2 tok/s) (length, cancel=False), expert cache 89.0% hit (+4.5% of the routed experts over PCIe)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] reading the prompt: 194,355 tokens, 10 s so far
+[strata] reading the prompt: 89,856 of 194,355 tokens, 21 s so far
+[strata] reading the prompt: 92,160 of 194,355 tokens, 22 s so far
+[strata] reading the prompt: 96,768 of 194,355 tokens, 32 s so far
+[strata] reading the prompt: 103,680 of 194,355 tokens, 42 s so far
+[strata] reading the prompt: 110,592 of 194,355 tokens, 53 s so far
+[strata] reading the prompt: 117,504 of 194,355 tokens, 63 s so far
+[strata] reading the prompt: 124,416 of 194,355 tokens, 74 s so far
+[strata] reading the prompt: 131,328 of 194,355 tokens, 84 s so far
+[strata] reading the prompt: 138,240 of 194,355 tokens, 95 s so far
+[strata] reading the prompt: 145,152 of 194,355 tokens, 105 s so far
+[strata] reading the prompt: 152,064 of 194,355 tokens, 116 s so far
+[strata] reading the prompt: 158,976 of 194,355 tokens, 126 s so far
+[strata] reading the prompt: 165,888 of 194,355 tokens, 137 s so far
+[strata] reading the prompt: 172,800 of 194,355 tokens, 148 s so far
+[strata] reading the prompt: 179,712 of 194,355 tokens, 159 s so far
+[strata] reading the prompt: 186,624 of 194,355 tokens, 170 s so far
+[strata] reading the prompt: 194,350 of 194,355 tokens, 179 s so far
+[strata] reading the prompt: 194,354 of 194,355 tokens, 181 s so far
+[strata] done: 8 tokens in 182 s (42.9 tok/s) (length, cancel=False), expert cache 94.5% hit (+3.1% of the routed experts over PCIe)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] thinking: 41 of max 60 tokens, 48.7 tok/s, 1 s
+[strata] done: 60 tokens in 1 s (48.7 tok/s) (length, cancel=False), expert cache 93.4% hit (+4.0% of the routed experts over PCIe)
+[strata] the reply reached max tokens while still thinking, so it has no answer: a thinking budget (reasoning_budget_tokens, in the request or in strata-<model>.json for every request) leaves room to answer
+[strata] reading the prompt: 224,735 tokens, 10 s so far
+[strata] reading the prompt: 188,928 of 224,735 tokens, 11 s so far
+[strata] reading the prompt: 193,536 of 224,735 tokens, 22 s so far
+[strata] reading the prompt: 195,840 of 224,735 tokens, 23 s so far
+[strata] reading the prompt: 200,448 of 224,735 tokens, 33 s so far
+[strata] reading the prompt: 202,752 of 224,735 tokens, 36 s so far
+[strata] reading the prompt: 207,360 of 224,735 tokens, 46 s so far
+[strata] reading the prompt: 209,664 of 224,735 tokens, 49 s so far
+[strata] reading the prompt: 214,272 of 224,735 tokens, 59 s so far
+[strata] reading the prompt: 216,576 of 224,735 tokens, 60 s so far
+[strata] reading the prompt: 223,488 of 224,735 tokens, 70 s so far
+[strata] reading the prompt: 224,734 of 224,735 tokens, 72 s so far
+[strata] thinking: 31 of max 900 tokens, 35.1 tok/s, 73 s
+[strata] thinking: 84 of max 900 tokens, 44.6 tok/s, 74 s
+[strata] done: 92 tokens in 75 s (43.0 tok/s) (stop, cancel=False), expert cache 92.2% hit (+5.3% of the routed experts over PCIe)
