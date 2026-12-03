@@ -1,0 +1,2 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] error: [account-home-redacted]/basalt/models/Qwen3.8-FN-UD-IQ3_XXS.basalt: gpu 0: GPU 0 (RTX 3060 Ti) is sm_86; the main card must be sm_120

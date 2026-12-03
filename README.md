@@ -28,7 +28,7 @@ RTX 5060 Ti 8G · Tesla P100 16G.
 | card | IQ3_S Strata (stock→tuned) | IQ3_XXS Basalt | IQ2_XS Strata (→+tail-skip) | IQ2_XS Basalt | VRAM peak (256k arm) | RAM peak | verdict |
 |---|---|---|---|---|---|---|---|
 | RTX 5050 8G | 8.5 → 12.9 | 12.4 | 26.6 → **31.4** | 15.6 | 7 668 MiB | 23.1 GiB | best config 31 tok/s; 256k context works (KV spills to RAM) |
-| RTX 3060 Ti 8G | running | | | | | | |
+| RTX 3060 Ti 8G | in progress | | | | | | |
 | RTX 3060 12G | pending | | | | | | |
 | RTX 3050 8G | pending | | | | | | |
 | RTX 5060 Ti 8G | pending | | | | | | |
