@@ -1,0 +1,9 @@
+model: qwen3.8-flash-next-custom-iq3-s
+CORRECT probe 9.2s text='56'
+CTX~4k prompt=967 total=11.0s rate=   88 tok/s (prefill+decode mixed, 150 out)
+CTX~4k WARM out=60 in 2.6s -> ~ 23.0 tok/s
+CTX~32k prompt=7573 total=15.8s rate=  480 tok/s (prefill+decode mixed, 150 out)
+CTX~32k WARM out=60 in 2.1s -> ~ 28.9 tok/s
+CTX~64k prompt=15070 total=23.5s rate=  641 tok/s (prefill+decode mixed, 150 out)
+CTX~64k WARM out=60 in 2.1s -> ~ 28.3 tok/s
+DECODE out=300 in 14.1s -> ~ 21.3 tok/s
