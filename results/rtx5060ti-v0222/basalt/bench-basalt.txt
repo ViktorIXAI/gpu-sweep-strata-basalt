@@ -1,0 +1,9 @@
+model: iq3xxs
+CORRECT probe 3.3s text='56'
+CTX~4k prompt=967 total=5.7s rate=  171 tok/s (prefill+decode mixed, 150 out)
+CTX~4k WARM out=52 in 1.7s -> ~ 31.4 tok/s
+CTX~32k prompt=7573 total=12.8s rate=  590 tok/s (prefill+decode mixed, 150 out)
+CTX~32k WARM out=52 in 1.6s -> ~ 32.9 tok/s
+CTX~64k prompt=15070 total=21.7s rate=  694 tok/s (prefill+decode mixed, 150 out)
+CTX~64k WARM out=50 in 1.5s -> ~ 33.4 tok/s
+DECODE out=300 in 12.3s -> ~ 24.4 tok/s
