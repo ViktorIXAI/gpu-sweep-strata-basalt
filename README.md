@@ -50,3 +50,4 @@ and thermals) live in `results/<card>/` with the card's own README.
 - `results/rtx5050/` — complete, see its README for full tables.
 - `results/rtx3060ti/` — complete (Basalt arms n/a, engine requires sm_120).
 - `results/rtx3050/` — complete (Basalt arms n/a; double-chain anomaly discarded, clean pass published).
+- `results/rtx5060ti/` — complete on rig **rev 2**; full Basalt pass; new park record 40.1 tok/s.
