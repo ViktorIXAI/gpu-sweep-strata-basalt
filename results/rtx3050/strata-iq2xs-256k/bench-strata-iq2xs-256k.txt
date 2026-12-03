@@ -1,0 +1,7 @@
+model: qwen3.8-flash-next-custom-iq2-xs-256k
+max_context: 262144 loaded: True
+CTX~100k prompt=94783 total=174.2s rate=   544 tok/s (mixed) text="We need answer user's question. User"
+CTX~100k WARM out=60 in 2.2s -> ~ 27.2 tok/s
+CTX~200k prompt=194355 total=230.6s rate=   843 tok/s (mixed) text="We need answer user's question. User"
+CTX~200k WARM out=60 in 1.9s -> ~ 31.1 tok/s
+NEEDLE@~224735 prompt total=96.0s out=84 found=True

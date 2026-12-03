@@ -1,37 +1,37 @@
 {
   "seconds": 300,
   "streams": 3,
-  "requests": 4,
+  "requests": 9,
   "errors": 0,
-  "tokens_total": 4800,
-  "avg_tok_s": 16.0,
+  "tokens_total": 10800,
+  "avg_tok_s": 36.0,
   "gpu_temp_c avg/max": [
-    56.2,
-    64.03
+    55.6,
+    63.5
   ],
   "power_w avg/max": [
-    88.5,
-    106.75
+    87.5,
+    109.82
   ],
   "sm_mhz avg/max": [
-    1982.3,
-    1995.0
+    1983.0,
+    1987.0
   ],
   "fan_pct avg/max": [
     25.4,
-    35.0
+    34.0
   ],
   "gpu_util avg/max": [
-    89.5,
+    94.1,
     100.0
   ],
   "cpu_pkg_c avg/max": [
-    50.9,
-    58.0
+    54.8,
+    59.0
   ],
   "nvme_c avg/max": [
-    44.1,
-    44.85
+    42.5,
+    43.85
   ],
   "swap_peak_mib": 0
 }
