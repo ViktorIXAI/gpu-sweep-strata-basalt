@@ -1,0 +1,1 @@
+Basalt arm not run on this card. Basalt v0.6.2 requires sm_120 (Blackwell); this card is sm_86 and the engine refuses to load on identical cards (see results/rtx3060ti/basalt/basalt-sm86-refusal.log). Per operator decision, Basalt runs only on 50-series cards.

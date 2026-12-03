@@ -35,7 +35,7 @@ session predates it).
 | RTX 5050 8G | 8.5 → 12.9 | 12.4 | 26.6 → **31.4** | 15.6 | — (predates soak) | best config 31 tok/s; 256k context works (KV spills to RAM) |
 | RTX 3060 Ti 8G | 9.2 → 14.1 | n/a — engine needs sm_120 | 30.7 → **33.2** | n/a | 65.7 °C @ 171 W, no throttle | beats the 5050 on every Strata arm; cool and silent under load |
 | RTX 3060 12G | pending | | | | | |
-| RTX 3050 8G | pending | | | | | |
+| RTX 3050 8G | in progress | n/a (engine needs sm_120) | in progress | n/a | | |
 | RTX 5060 Ti 8G | pending | | | | | |
 | Tesla P100 16G | pending | | | | | |
 
