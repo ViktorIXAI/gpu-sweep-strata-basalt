@@ -1,0 +1,7 @@
+model: qwen4-35b-a3b-ud-iq4-xs-q4lite
+max_context: 131072 loaded: True
+CTX~40k prompt=36466 total=33.5s rate=  1090 tok/s (mixed) text=''
+CTX~40k WARM out=60 in 1.3s -> ~ 47.5 tok/s
+CTX~100k prompt=94753 total=69.4s rate=  1366 tok/s (mixed) text=''
+CTX~100k WARM out=60 in 1.2s -> ~ 48.2 tok/s
+NEEDLE@~94777 prompt total=17.1s found=True text='**4471**'

@@ -1,0 +1,29 @@
+model: qwen3.8-flash-next-custom-iq2-xs
+max_context: 65536 loaded: True
+CTX~40k prompt=36496 total=57.5s rate=   635 tok/s (mixed) text=''
+CTX~40k WARM out=60 in 1.6s -> ~ 36.9 tok/s
+Traceback (most recent call last):
+  File "[user]/bench/bench_long.py", line 44, in <module>
+    pt, ct, dt, txt = chat(p + "\nQuestion: what do the clerks copy nightly? Answer with three words.", 8)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[user]/bench/bench_long.py", line 27, in chat
+    r = json.load(urllib.request.urlopen(urllib.request.Request(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
