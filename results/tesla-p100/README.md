@@ -5,3 +5,5 @@ q4-lite unavailable on Pascal (Blackwell-only kernels); Qwen4 on Strata not poss
 
 Strata iq2_xs-128k-res on P100 (first pass): 40k cold 52.9s (691), 100k cold 202.6s (468), warm@100k 20.4;
 NEEDLE@94.8k returned EMPTY text (not a wrong answer) - retry pass pending.
+Retry pass: needle@94.8k EMPTY again (49.7s) - reproducible on P100 with the 128k profile;
+64k profile unaffected. Likely KV/host-offload gap in the Pascal (cuda12) build at >64k.
