@@ -33,17 +33,35 @@ Full log: `pack-q4.log` (iq_pack first hit `blk.*.weight is Q8_0, but the
 engine requires BF16; use --compat-bf16` — fixed — then died in
 `strata_tokenizer.py` on the unknown `qwen4` pre-tokenizer rule).
 
-## Planned unblock (in progress)
+## Blocker 2 (found while serving)
 
-Transcribe the `qwen4` pre-tokenizer regex from the Strata engine source
-(same method the tool itself documents for `qwen35`/`qwen2`: "copied from
-the oracle"), inject the patched tokenizer tool via a bind-mount into the
-hand-built 0.2.25 image, rebuild the pack, serve at `--max-context 131072`
-with `--kv int8 --kv-grow` as in every depth arm.
+After the pack built, serve died with the engine exiting code 2 on the line:
+
+```
+strata generate: native experts: expert geometry is not whole blocks
+```
+
+Findings from the v0.2.25 release + source:
+
+- The main Strata engine (0.1.73) declares the family `qwen4exp`, but its
+  native-expert tier rejects this GGUF's expert geometry.
+- Qwen4 quantized shapes are meant for a dedicated SHAPE engine
+  (`strata-q4-lite`, "engine compiled with -DSTRATA_GEOMETRY=q4_lite",
+  family `qwen4exp_q4_lite`) — packaging docs describe it, but the v0.2.25
+  update feed's `shape_engines` list carries only `hy4`, `inkling2`,
+  `ling32`: **the q4-lite engine package is not published yet.**
+
+## Workaround in flight
+
+Trying `UD-IQ4_XS` (32.0 GB total: 20.5 + 11.5 GB shards) — plain-block
+quantization instead of K-quant super-blocks, which the native-expert
+loader may accept. Same 4-bit class the run asked for. Download started,
+pack + profile + serve next, same 128k arm.
 
 ## Status
 
 - [x] 4-bit quant downloaded + size-verified
 - [x] engine family support confirmed
-- [x] blocker identified and logged
-- [ ] tokenizer rule transcribed → pack → serve → first token/s figures
+- [x] blocker identified and logged (tokenizer — patched+round-tripped;
+      native-expert geometry — vendor gap, q4-lite shape engine pending)
+- [ ] UD-IQ4_XS attempt → serve at 128k → first token/s figures
