@@ -1,0 +1,7 @@
+model: /models/IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf
+max_context: None loaded: None
+CTX~40k prompt=36466 total=106.3s rate=   343 tok/s (mixed) text=''
+CTX~40k WARM out=60 in 2.7s -> ~ 21.8 tok/s
+CTX~100k prompt=94753 total=165.2s rate=   573 tok/s (mixed) text=''
+CTX~100k WARM out=60 in 4.3s -> ~ 14.0 tok/s
+NEEDLE@~94777 prompt total=171.4s found=True text='4471'
