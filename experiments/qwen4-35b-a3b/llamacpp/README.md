@@ -40,6 +40,23 @@ Verdict: llama.cpp is a working fallback for Qwen4 today (~3x slower than
 the tuned Strata Flash-Next baseline, prefill is the weak spot), but for a
 fair Qwen4 speed story we still wait for Strata's `q4-lite` engine.
 
+## MTP acceleration module + vision (mmproj), same card
+`--mmproj mmproj-F16.gguf` and `-md MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf
+--spec-type draft-mtp --spec-draft-n-max 3`:
+- **MTP makes it slower here: DECODE 300@4k = 15.0 tok/s** (vs 32.0 plain),
+  draft acceptance 0.35 / mean len 2.0 — with experts offloaded to RAM the
+  multi-token verification costs more than it wins. Recommendation: run
+  WITHOUT MTP on 8 GB cards; retest when the model fits VRAM.
+- **Vision works**: synthetic pixel-art test (5 blocky digits, image sent as
+  base64 PNG via chat completions) was parsed with visible reasoning over
+  the pixel grid; it answered "8676" for truth "82764" — pipeline proven,
+  OCR of crude synthetic glyphs imperfect (needs larger token budget for
+  its chain-of-thought: 300-1200 reasoning tokens before the answer).
+- Both helper files were corrupted by curl resume-on-redirect (HTML stub
+  prepended); repaired by splicing the missing 1156-byte GGUF head from a
+  ranged fetch. When downloading unsloth files with `-C -`, always verify
+  `head -c 4 == GGUF`.
+
 ## Reproduce
 `bench-llamacpp.txt` (short-ctx arm) and `bench-llamacpp-128k.txt`
 (depth arm) are the raw outputs of the standard harnesses.

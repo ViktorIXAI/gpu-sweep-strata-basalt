@@ -1,0 +1,9 @@
+model: /models/IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf
+CORRECT probe 11.8s text='56'
+CTX~4k prompt=937 total=11.9s rate=   79 tok/s (prefill+decode mixed, 150 out)
+CTX~4k WARM out=60 in 3.4s -> ~ 17.5 tok/s
+CTX~32k prompt=7543 total=27.8s rate=  271 tok/s (prefill+decode mixed, 150 out)
+CTX~32k WARM out=60 in 3.2s -> ~ 18.8 tok/s
+CTX~64k prompt=15040 total=48.3s rate=  311 tok/s (prefill+decode mixed, 150 out)
+CTX~64k WARM out=60 in 3.7s -> ~ 16.3 tok/s
+DECODE out=300 in 19.9s -> ~ 15.0 tok/s
