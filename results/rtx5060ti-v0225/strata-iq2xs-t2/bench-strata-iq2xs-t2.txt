@@ -1,0 +1,9 @@
+model: qwen3.8-flash-next-custom-iq2-xs
+CORRECT probe 3.7s text='We need answer user asks "What is 7*8? Answer with a number.'
+CTX~4k prompt=967 total=6.5s rate=  149 tok/s (prefill+decode mixed, 150 out)
+CTX~4k WARM out=60 in 1.0s -> ~ 58.0 tok/s
+CTX~32k prompt=7573 total=11.7s rate=  646 tok/s (prefill+decode mixed, 150 out)
+CTX~32k WARM out=60 in 1.0s -> ~ 60.8 tok/s
+CTX~64k prompt=15070 total=15.4s rate=  979 tok/s (prefill+decode mixed, 150 out)
+CTX~64k WARM out=60 in 1.0s -> ~ 60.9 tok/s
+DECODE out=300 in 7.1s -> ~ 42.3 tok/s
