@@ -51,17 +51,22 @@ Findings from the v0.2.25 release + source:
   update feed's `shape_engines` list carries only `hy4`, `inkling2`,
   `ling32`: **the q4-lite engine package is not published yet.**
 
-## Workaround in flight
+## Verdict (as of Strata 0.2.25, build 0.1.73)
 
-Trying `UD-IQ4_XS` (32.0 GB total: 20.5 + 11.5 GB shards) — plain-block
-quantization instead of K-quant super-blocks, which the native-expert
-loader may accept. Same 4-bit class the run asked for. Download started,
-pack + profile + serve next, same 128k arm.
+Qwen4-35B-A3B GGUFs **cannot be served yet** on the main Strata engine:
+the native-expert tier rejects the model's expert geometry ("expert
+geometry is not whole blocks") for both UD-Q4_K_XL (36.2 GB) and
+UD-IQ4_XS (32.0 GB); `--mmap-experts` and `STRATA_EXPERT_V2=0` do not
+change it. The intended vehicle — the `strata-q4-lite` shape engine — is
+described in the packaging docs but **not published in the v0.2.25 feed**
+(only hy4/inkling2/ling32). A watcher polls the release feed hourly for
+the q4-lite package (or a newer Strata release) and the bench will run
+the moment it lands: 128k arm, same protocol.
 
 ## Status
 
-- [x] 4-bit quant downloaded + size-verified
-- [x] engine family support confirmed
-- [x] blocker identified and logged (tokenizer — patched+round-tripped;
-      native-expert geometry — vendor gap, q4-lite shape engine pending)
-- [ ] UD-IQ4_XS attempt → serve at 128k → first token/s figures
+- [x] 4-bit quants downloaded + size-verified (Q4_K_XL 36.2 GB, IQ4_XS 32.0 GB)
+- [x] engine family support confirmed (`strata --families` → qwen4exp)
+- [x] tokenizer blocker solved (patched rule, round-trip 16/16 clean)
+- [x] expert-geometry blocker documented (vendor gap, q4-lite pending)
+- [x] watcher armed on the feed (hourly, 14-day window)
