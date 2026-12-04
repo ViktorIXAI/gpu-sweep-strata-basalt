@@ -1,0 +1,29 @@
+model shards: Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf, Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf
+index.txt: 788 tensors, 344 served natively, 0 in extra.bin, arena 0.44 GiB
+conversions.json: 166 tensors converted to the engine's form (82 exact, 84 rounded; max |err| 0.015)
+compat-bf16: 84 tensors, 0.33 GiB; expert and PLE table bytes unchanged
+Traceback (most recent call last):
+  File "/opt/strata/terminal/tools/strata_tokenizer.py", line 712, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/opt/strata/terminal/tools/strata_tokenizer.py", line 689, in main
+    cfg = extract(args.gguf, args.out)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/strata/terminal/tools/strata_tokenizer.py", line 624, in extract
+    tk = Tokenizer.from_gguf(gguf_path)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/strata/terminal/tools/strata_tokenizer.py", line 285, in from_gguf
+    return cls(list(md["tokenizer.ggml.tokens"]), list(md["tokenizer.ggml.merges"]),
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/strata/terminal/tools/strata_tokenizer.py", line 183, in __init__
+    raise UnknownPreTokenizer("This model splits text with a rule Strata doesn't have yet (%r), so it isn't loaded: "
+UnknownPreTokenizer: This model splits text with a rule Strata doesn't have yet ('qwen4'), so it isn't loaded: running it with the wrong rule would change what it reads.
+Traceback (most recent call last):
+  File "/opt/strata/terminal/tools/iq_pack.py", line 843, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/opt/strata/terminal/tools/iq_pack.py", line 756, in main
+    subprocess.run([sys.executable, str(HERE / "strata_tokenizer.py"), "--gguf", str(src), "--out", str(out)],
+  File "/opt/strata/terminal/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/strata/terminal/python/bin/python3.12', '/opt/strata/terminal/tools/strata_tokenizer.py', '--gguf', '/models/Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf', '--out', '/data/packs/qwen4-35b-a3b']' returned non-zero exit status 1.
