@@ -1,0 +1,14 @@
+model: /models/IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf (llama.cpp server-cuda, c=131072, fa auto, kv q4_0)
+host: rev2 rig, Tesla P100-PCIE-16GB, driver 580.196.11, 62 GB RAM; VRAM used ~15.2 GB
+note: rerun of the published P100 llama arm (same flags), for cross-card comparability with 3050/P100 pairs.
+
+CORRECT probe 20.7s text='56'
+CTX~4k prompt=937 total=10.3s rate=   91 tok/s (prefill+decode mixed, 150 out)
+CTX~4k WARM out=60 in 2.0s -> ~ 29.8 tok/s
+CTX~32k prompt=7543 total=22.2s rate=  340 tok/s (prefill+decode mixed, 150 out)
+CTX~32k WARM out=60 in 2.1s -> ~ 28.0 tok/s
+CTX~64k prompt=15040 total=42.0s rate=  358 tok/s (prefill+decode mixed, 150 out)
+CTX~64k WARM out=60 in 2.2s -> ~ 26.8 tok/s
+DECODE out=300 in 10.5s -> ~ 28.6 tok/s
+
+prefill-only estimates (total minus decode-at-28.6): ~4k: ~183 t/s; ~32k: ~444 t/s; ~64k: ~409 t/s
