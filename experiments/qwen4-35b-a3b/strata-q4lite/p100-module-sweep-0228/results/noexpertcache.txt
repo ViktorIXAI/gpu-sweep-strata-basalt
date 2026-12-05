@@ -1,0 +1,5 @@
+ARM noexpertcache-64k model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+RESULT arm=noexpertcache-64k ctx=64k prompt_tokens=62757 ttft=82.03 prefill_tps=765.1 decode_tps=47.7 total=82.3
+NEEDLE arm=noexpertcache-64k ctx=64k prompt_tokens=63776 found=True answer='The secret code is stated: 73921.73921'
+ARM_DONE noexpertcache-64k

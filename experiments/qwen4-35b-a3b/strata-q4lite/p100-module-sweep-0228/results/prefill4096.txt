@@ -1,0 +1,12 @@
+ARM prefill4096 model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+ARM prefill4096-64k model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+RESULT arm=prefill4096-64k ctx=64k prompt_tokens=62757 ttft=85.52 prefill_tps=733.8 decode_tps=47.6 total=85.8
+NEEDLE arm=prefill4096-64k ctx=64k prompt_tokens=63776 found=True answer='The user asks for the secret code. It wa'
+ARM_DONE prefill4096-64k
+ARM prefill4096-256k model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+RESULT arm=prefill4096-256k ctx=256k prompt_tokens=256986 ttft=432.96 prefill_tps=593.6 decode_tps=41.8 total=433.3
+NEEDLE arm=prefill4096-256k ctx=256k prompt_tokens=258014 found=True answer='The user asks for the secret code. It wa'
+ARM_DONE prefill4096-256k

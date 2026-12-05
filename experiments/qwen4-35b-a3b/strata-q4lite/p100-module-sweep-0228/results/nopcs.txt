@@ -1,0 +1,5 @@
+ARM nopcs-64k model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+RESULT arm=nopcs-64k ctx=64k prompt_tokens=62757 ttft=82.00 prefill_tps=765.4 decode_tps=47.6 total=82.3
+NEEDLE arm=nopcs-64k ctx=64k prompt_tokens=63776 found=True answer='The user asks for the secret code. It wa'
+ARM_DONE nopcs-64k

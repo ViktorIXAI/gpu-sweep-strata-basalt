@@ -1,0 +1,55 @@
+ARM base model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+RESULT arm=base ctx=32k prompt_tokens=30384 ttft=38.06 prefill_tps=798.4 decode_tps=48.7 total=38.4
+Traceback (most recent call last):
+  File "[account-home]/sweep28/bench2.py", line 122, in <module>
+    r = chat(p, 16)
+        ^^^^^^^^^^^
+  File "[account-home]/sweep28/bench2.py", line 93, in chat
+    raise last
+  File "[account-home]/sweep28/bench2.py", line 76, in chat
+    return chat_stream(prompt, maxtok, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[account-home]/sweep28/bench2.py", line 33, in chat_stream
+    resp = post("/v1/chat/completions", body, timeout, stream=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[account-home]/sweep28/bench2.py", line 26, in post
+    return urllib.request.urlopen(r, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+ARM base-32k model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+RESULT arm=base-32k ctx=32k prompt_tokens=30384 ttft=38.07 prefill_tps=798.2 decode_tps=48.9 total=38.4
+ARM_DONE base-32k
+ARM base-64k model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+RESULT arm=base-64k ctx=64k prompt_tokens=62757 ttft=82.00 prefill_tps=765.3 decode_tps=47.7 total=82.3
+NEEDLE arm=base-64k ctx=64k prompt_tokens=63776 found=True answer='The secret code is stated: 73921.73921'
+ARM_DONE base-64k
+ARM base-128k model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+RESULT arm=base-128k ctx=128k prompt_tokens=127494 ttft=181.26 prefill_tps=703.4 decode_tps=45.3 total=181.6
+NEEDLE arm=base-128k ctx=128k prompt_tokens=128522 found=True answer='The secret code is stated in the text: 7'
+ARM_DONE base-128k
+ARM base-256k model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+RESULT arm=base-256k ctx=256k prompt_tokens=256986 ttft=415.79 prefill_tps=618.1 decode_tps=41.7 total=416.1
+NEEDLE arm=base-256k ctx=256k prompt_tokens=258014 found=True answer='The user asks for the secret code. It wa'
+ARM_DONE base-256k

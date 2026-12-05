@@ -35,3 +35,5 @@ Result on Tesla P100 16 GB (served from image 0.2.28-q4, port 8085):
 Caveat: single short request; long-context and needle behavior on sm_60
 still to be benched (earlier Pascal runs failed needles above ~94.8k tokens
 on the cuda12 engine build from 0.2.27).
+
+Update (2026-12-05): the long-context / needle validation landed — see `p100-module-sweep-0228/` (18 cells, needles found at 64k/128k/256k, `STRATA_SM60_PERF=1` worth +9.9% decode on Pascal).

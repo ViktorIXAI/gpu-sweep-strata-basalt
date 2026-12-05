@@ -1,0 +1,47 @@
+ARM kvint8 model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+RESULT arm=kvint8 ctx=64k prompt_tokens=62757 ttft=80.79 prefill_tps=776.8 decode_tps=47.7 total=81.1
+NEEDLE arm=kvint8 ctx=64k prompt_tokens=63776 found=True answer='The user asks for the secret code. It wa'
+Traceback (most recent call last):
+  File "[account-home]/sweep28/bench2.py", line 122, in <module>
+    r = chat(p, 16)
+        ^^^^^^^^^^^
+  File "[account-home]/sweep28/bench2.py", line 93, in chat
+    raise last
+  File "[account-home]/sweep28/bench2.py", line 76, in chat
+    return chat_stream(prompt, maxtok, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[account-home]/sweep28/bench2.py", line 33, in chat_stream
+    resp = post("/v1/chat/completions", body, timeout, stream=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "[account-home]/sweep28/bench2.py", line 26, in post
+    return urllib.request.urlopen(r, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+ARM kvint8-64k model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+RESULT arm=kvint8-64k ctx=64k prompt_tokens=62757 ttft=80.84 prefill_tps=776.3 decode_tps=47.6 total=81.2
+NEEDLE arm=kvint8-64k ctx=64k prompt_tokens=63776 found=True answer='The user asks for the secret code. It wa'
+ARM_DONE kvint8-64k
+ARM kvint8-256k model qwen4-35b-a3b-ud-iq4-xs-q4lite base http://localhost:8086
+CALIB prompt_tokens=1822 tokens_per_unit=9.11
+RESULT arm=kvint8-256k ctx=256k prompt_tokens=256986 ttft=411.55 prefill_tps=624.4 decode_tps=41.5 total=411.9
+NEEDLE arm=kvint8-256k ctx=256k prompt_tokens=258014 found=True answer='The user asks for the secret code. It wa'
+ARM_DONE kvint8-256k
