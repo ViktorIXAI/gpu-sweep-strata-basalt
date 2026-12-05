@@ -37,6 +37,7 @@ session predates it).
 |---|---|---|---|---|---|---|
 | RTX 5050 8G | 8.5 → 12.9 | 12.4 | 26.6 → **31.4** | 15.6 | — (predates soak) | best config 31 tok/s; 256k context works (KV spills to RAM) |
 | RTX 3060 Ti 8G | 9.2 → 14.1 | n/a — engine needs sm_120 | 30.7 → **33.2** | n/a | 65.7 °C @ 171 W, no throttle | beats the 5050 on every Strata arm; cool and silent under load |
+| RTX 3060 Ti 8G (rev 2 re-run) | 7.9 -> **22.5** | n/a - engine needs sm_120 | 40.1 -> **41.7** | n/a | 66.2 C @ 190 W, no throttle | rig rev 2 (64 GB dual-channel): tuned IQ3_S decodes 2.4x faster than rev 1; IQ2_XS +26%; context ladder to 256k with needle recall at 224.7k | 
 | RTX 3060 12G | pending | | | | | |
 | RTX 3050 8G | 8.4 → 12.5 | n/a — engine needs sm_120 | 24.3 → **25.7** | n/a | 63.5 °C @ 110 W, no throttle | slowest of the 8 GB set, but ~80% of the 5050 result at 60% of its power; 256k fits too |
 | RTX 5060 Ti 8G | 15.1 → 21.3 | 24.9 | 37.1 → **40.1** | 26.1 | 65.4 °C @ 128 W, no throttle | **park record**; measured on rig rev 2 (64 GB dual-channel) — see rig-config.md |
@@ -51,3 +52,4 @@ and thermals) live in `results/<card>/` with the card's own README.
 - `results/rtx3060ti/` — complete (Basalt arms n/a, engine requires sm_120).
 - `results/rtx3050/` — complete (Basalt arms n/a; double-chain anomaly discarded, clean pass published).
 - `results/rtx5060ti/` — complete on rig **rev 2**; full Basalt pass; new park record 40.1 tok/s.
+- `results/rtx3060ti-rev2/` - re-run on rig rev 2 after card swap; driver 620.73.04; see its README.
